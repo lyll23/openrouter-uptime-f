@@ -107,20 +107,24 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T17:57:18+00:00 UTC)
+## Current status (2026-11-29T23:58:05+00:00 UTC)
 
-475 models polled, 1434 inference endpoints:
-up 1011, degraded 23, down 5, idle 395.
+475 models polled, 1433 inference endpoints:
+up 979, degraded 21, down 9, idle 424.
 
-Currently down (5):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-pro-0813` | `pearl-research/fp8` | Pearl Research | 0% | n/a |
 | `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 0% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 33% | 0% |
-| `nvidia/nemotron-3.5-lightning:free` | `nvidia/nvfp4` | Nvidia | 50% | 100% |
-| `openai/gpt-oss-120b` | `amazon-bedrock` | Amazon Bedrock | 93% | 60% |
+| `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 0% | 0% |
+| `google/gemini-3.6-flash` | `google-ai-studio/flex` | Google AI Studio | 0% | 0% |
+| `google/gemma-3-4b-it` | `parasail/bf16` | Parasail | 67% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | n/a |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 67% | 0% |
+| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 29% | 80% |
+| `z-ai/glm-5.3` | `novita/fp8` | Novita | 43% | 80% |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 84% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
