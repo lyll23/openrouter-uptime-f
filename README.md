@@ -107,22 +107,31 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-28T20:16:43+00:00 UTC)
+## Current status (2026-11-29T01:22:45+00:00 UTC)
 
-476 models polled, 1431 inference endpoints:
-up 1002, degraded 37, down 7, idle 385.
+476 models polled, 1434 inference endpoints:
+up 971, degraded 40, down 20, idle 403.
 
-Currently down (7):
+Currently down (20):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | 0% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `novita/fp8` | Novita | 61% | 0% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `novita/fp8` | Novita | 21% | 0% |
+| `deepseek/deepseek-v4-pro` | `novita/fp8` | Novita | 38% | 0% |
+| `deepseek/deepseek-v4-pro-0813` | `coreweave/fp8` | CoreWeave | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash` | `novita/fp8` | Novita | 47% | 0% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 48% | 100% |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `minimax/minimax-m3` | `deepinfra/fp8` | DeepInfra | 50% | 20% |
-| `qwen/qwen3.8-27b` | `primeintellect/fast` | PrimeIntellect | 75% | n/a |
-| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 60% | 0% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | 0% |
+| `qwen/qwen3-32b` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 14% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `primeintellect/fp8` | PrimeIntellect | 29% | 100% |
+| `qwen/qwen3.6-35b-a3b` | `primeintellect/fast` | PrimeIntellect | 17% | 100% |
+| `qwen/qwen3.6-35b-a3b` | `siliconflow/fp8` | SiliconFlow | 29% | n/a |
+| `thedrummer/cydonia-24b-v4.1` | `parasail/bf16` | Parasail | 86% | 60% |
+| `z-ai/glm-4.7` | `novita/fp8` | Novita | 52% | 0% |
+| plus 5 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
