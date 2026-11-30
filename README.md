@@ -107,26 +107,26 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-30T21:13:20+00:00 UTC)
+## Current status (2026-11-30T23:27:28+00:00 UTC)
 
-469 models polled, 1416 inference endpoints:
-up 1007, degraded 31, down 11, idle 367.
+472 models polled, 1419 inference endpoints:
+up 1025, degraded 26, down 11, idle 357.
 
 Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
-| `deepseek/deepseek-v3.1-terminus` | `siliconflow/fp8` | SiliconFlow | 70% | 100% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 17% | 20% |
-| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 0% | n/a |
-| `google/gemini-4-carbon` | `google-ai-studio/priority` | Google AI Studio | 0% | n/a |
-| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 100% | n/a |
-| `google/gemma-3-12b-it` | `deepinfra/bf16` | DeepInfra | 73% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `nvidia/nemotron-3.5-super-vl` | `darkbloom/nvfp4` | Darkbloom | 0% | 0% |
-| `qwen/qwen3-vl-235b-a22b-instruct` | `venice/fp8` | Venice | 57% | 60% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 25% | n/a |
+| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 0% | 0% |
+| `qwen/qwen3.8-27b` | `streamlake` | StreamLake | 43% | 0% |
+| `qwen/qwen3.8-flash` | `featherless/fp8` | Featherless | 12% | 0% |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 30% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
@@ -135,7 +135,6 @@ Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/
 ### Systemic events
 _Fleet-level changes extracted from the change logs every run; per-model churn is omitted._
 
-- **2026-11-17 22:57** — **4 models added to the catalog in one poll**: `openai/gpt-6.2-astra-pro:batch`, `openai/gpt-6.2-astra:batch`, `openai/gpt-6.2-sol-pro:batch`, `openai/gpt-6.2-sol:batch`.
 - **2026-11-23 21:31** — provider `relace` changed its terms of service url.
 - **2026-11-23 21:31** — provider `relace` changed its privacy policy url.
 - **2026-11-23 21:31** — provider `relace` changed its status page.
@@ -147,6 +146,7 @@ _Fleet-level changes extracted from the change logs every run; per-model churn i
 - **2026-11-30 07:55** — **3 models removed from the catalog in one poll**: `inclusionai/ling-3.0-tiny`, `nvidia/nemotron-3.5-content-safety`, `z-ai/glm-5.2:batch`.
 - **2026-11-30 21:13** — **3 models added to the catalog in one poll**: `inclusionai/ling-3.2-air`, `stepfun/step-5`, `~moonshotai/kimi-pro-latest`.
 - **2026-11-30 21:13** — **6 models removed from the catalog in one poll**: `anthropic/claude-sonnet-4.5:batch`, `moondream/moondream3-preview`, `moondream/moondream3.1-9b-a2b`, `nex-agi/nex-n2.5-mini`, `nex-agi/nex-n2.5-pro`, `nex-agi/nex-n2.6`.
+- **2026-11-30 23:27** — **3 models added to the catalog in one poll**: `~google/gemini-carbon-latest`, `~google/gemini-hydrogen-latest`, `~google/gemini-neon-latest`.
 
 Full logs: [`status/model_changes.jsonl`](status/model_changes.jsonl), [`status/provider_changes.jsonl`](status/provider_changes.jsonl).
 
