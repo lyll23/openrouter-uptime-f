@@ -107,27 +107,26 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-30T09:56:41+00:00 UTC)
+## Current status (2026-11-30T21:13:20+00:00 UTC)
 
-472 models polled, 1426 inference endpoints:
-up 1033, degraded 38, down 12, idle 343.
+469 models polled, 1416 inference endpoints:
+up 1007, degraded 31, down 11, idle 367.
 
-Currently down (12):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | 0% | n/a |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 40% | 50% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 46% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 33% | 0% |
-| `meta/muse-spark-open` | `modal` | Modal | 36% | 100% |
-| `meta/muse-spark-open` | `nebius/fp4` | Nebius | 45% | 100% |
-| `moonshotai/kimi-k3` | `makora/fp4` | Makora | 40% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 37% | 0% |
-| `qwen/qwen3-vl-235b-a22b-instruct` | `venice/fp8` | Venice | 0% | 0% |
-| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | n/a | n/a |
-| `qwen/qwen3.8-flash` | `featherless/fp8` | Featherless | 19% | 0% |
-| `z-ai/glm-5.2` | `novita/fp8` | Novita | 37% | 0% |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
+| `deepseek/deepseek-v3.1-terminus` | `siliconflow/fp8` | SiliconFlow | 70% | 100% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
+| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 17% | 20% |
+| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 0% | n/a |
+| `google/gemini-4-carbon` | `google-ai-studio/priority` | Google AI Studio | 0% | n/a |
+| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 100% | n/a |
+| `google/gemma-3-12b-it` | `deepinfra/bf16` | DeepInfra | 73% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `nvidia/nemotron-3.5-super-vl` | `darkbloom/nvfp4` | Darkbloom | 0% | 0% |
+| `qwen/qwen3-vl-235b-a22b-instruct` | `venice/fp8` | Venice | 57% | 60% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
@@ -136,8 +135,6 @@ Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/
 ### Systemic events
 _Fleet-level changes extracted from the change logs every run; per-model churn is omitted._
 
-- **2026-11-17 21:16** — **4 models added to the catalog in one poll**: `openai/gpt-6.2-astra`, `openai/gpt-6.2-astra-pro`, `openai/gpt-6.2-sol`, `openai/gpt-6.2-sol-pro`.
-- **2026-11-17 21:16** — provider `pearl-research` changed its status page.
 - **2026-11-17 22:57** — **4 models added to the catalog in one poll**: `openai/gpt-6.2-astra-pro:batch`, `openai/gpt-6.2-astra:batch`, `openai/gpt-6.2-sol-pro:batch`, `openai/gpt-6.2-sol:batch`.
 - **2026-11-23 21:31** — provider `relace` changed its terms of service url.
 - **2026-11-23 21:31** — provider `relace` changed its privacy policy url.
@@ -148,6 +145,8 @@ _Fleet-level changes extracted from the change logs every run; per-model churn i
 - **2026-11-25 23:40** — **4 models added to the catalog in one poll**: `mistralai/codestral-2508:batch`, `mistralai/ministral-8b-2512:batch`, `mistralai/mistral-large-2512:batch`, `mistralai/mistral-small-2603:batch`.
 - **2026-11-26 19:07** — **3 models added to the catalog in one poll**: `inclusionai/lingsante-3.1-air-vl`, `moonshotai/kimi-k2`, `moonshotai/kimi-k2-0905`.
 - **2026-11-30 07:55** — **3 models removed from the catalog in one poll**: `inclusionai/ling-3.0-tiny`, `nvidia/nemotron-3.5-content-safety`, `z-ai/glm-5.2:batch`.
+- **2026-11-30 21:13** — **3 models added to the catalog in one poll**: `inclusionai/ling-3.2-air`, `stepfun/step-5`, `~moonshotai/kimi-pro-latest`.
+- **2026-11-30 21:13** — **6 models removed from the catalog in one poll**: `anthropic/claude-sonnet-4.5:batch`, `moondream/moondream3-preview`, `moondream/moondream3.1-9b-a2b`, `nex-agi/nex-n2.5-mini`, `nex-agi/nex-n2.5-pro`, `nex-agi/nex-n2.6`.
 
 Full logs: [`status/model_changes.jsonl`](status/model_changes.jsonl), [`status/provider_changes.jsonl`](status/provider_changes.jsonl).
 
