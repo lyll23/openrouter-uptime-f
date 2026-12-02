@@ -107,31 +107,25 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-02T07:50:52+00:00 UTC)
+## Current status (2026-12-02T13:57:04+00:00 UTC)
 
-469 models polled, 1400 inference endpoints:
-up 985, degraded 29, down 24, idle 362.
+465 models polled, 1397 inference endpoints:
+up 1008, degraded 39, down 10, idle 340.
 
-Currently down (24):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
-| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 12% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `particle-ai/us/flex` | Particle AI | 67% | 100% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 36% | 0% |
+| `deepseek/deepseek-r1-0528` | `featherless/fp4` | Featherless | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `particle-ai/us/flex` | Particle AI | 30% | 0% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 47% | 100% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 50% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 12% | 25% |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `liquid/lfm-3-1.7b:free` | `liquid` | Liquid | 3% | 0% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 69% | 0% |
-| `nvidia/nemotron-3.5-super-vl` | `io-net/nvfp4` | Io Net | 0% | 0% |
-| `openai/gpt-6.2-sol` | `azure` | Azure | 47% | 0% |
-| `openai/gpt-6.2-sol-pro` | `azure` | Azure | 47% | 0% |
-| `z-ai/glm-4.5` | `z-ai/fp8` | Z.AI | 57% | 0% |
-| `z-ai/glm-4.6v` | `z-ai/fp8` | Z.AI | 62% | 67% |
-| plus 9 more | | | | |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 33% | 50% |
+| `z-ai/glm-5.3` | `novita/fp8` | Novita | 63% | 60% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
@@ -140,7 +134,6 @@ Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/
 ### Systemic events
 _Fleet-level changes extracted from the change logs every run; per-model churn is omitted._
 
-- **2026-11-23 21:31** — provider `relace` changed its privacy policy url.
 - **2026-11-23 21:31** — provider `relace` changed its status page.
 - **2026-11-24 16:16** — **3 models removed from the catalog in one poll**: `dots-studio/dots-3-note-preview:free`, `mistralai/mistral-medium-3`, `mistralai/mistral-medium-3.1`.
 - **2026-11-25 00:51** — **3 models added to the catalog in one poll**: `upstage/solar-mini-4-5`, `upstage/solar-pro-4-contributor`, `xiaomi/mimo-v2.6-flash-mopd`.
@@ -152,6 +145,7 @@ _Fleet-level changes extracted from the change logs every run; per-model churn i
 - **2026-11-30 21:13** — **6 models removed from the catalog in one poll**: `anthropic/claude-sonnet-4.5:batch`, `moondream/moondream3-preview`, `moondream/moondream3.1-9b-a2b`, `nex-agi/nex-n2.5-mini`, `nex-agi/nex-n2.5-pro`, `nex-agi/nex-n2.6`.
 - **2026-11-30 23:27** — **3 models added to the catalog in one poll**: `~google/gemini-carbon-latest`, `~google/gemini-hydrogen-latest`, `~google/gemini-neon-latest`.
 - **2026-12-01 16:14** — **4 models removed from the catalog in one poll**: `google/gemini-2.5-flash`, `google/gemini-2.5-pro`, `openai/gpt-5-image-mini`, `sao10k/l3.1-euryale-70b`.
+- **2026-12-02 13:57** — **4 models removed from the catalog in one poll**: `openai/gpt-4-turbo:batch`, `openai/gpt-4.1-nano:batch`, `openai/o3-mini:batch`, `openai/o4-mini:batch`.
 
 Full logs: [`status/model_changes.jsonl`](status/model_changes.jsonl), [`status/provider_changes.jsonl`](status/provider_changes.jsonl).
 
