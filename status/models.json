@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-02T13:57:04+00:00",
- "count": 465,
+ "generated": "2026-12-03T09:29:13+00:00",
+ "count": 468,
  "models": [
   {
    "id": "aion-labs/aion-2.0",
@@ -431,6 +431,12 @@
   {
    "id": "deepseek/deepseek-v4.1-flash-1017:batch",
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (batch)",
+   "created": 1792225624,
+   "context_length": 1048576
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
    "created": 1792225624,
    "context_length": 1048576
   },
@@ -1099,12 +1105,6 @@
    "name": "Mistral: Voxtral Small 24B 2507",
    "created": 1761835144,
    "context_length": 32768
-  },
-  {
-   "id": "moonshotai/kimi-k2-0905",
-   "name": "MoonshotAI: Kimi K2 0905",
-   "created": 1757021147,
-   "context_length": 262144
   },
   {
    "id": "moonshotai/kimi-k2.5",
@@ -1899,6 +1899,12 @@
    "context_length": 1048576
   },
   {
+   "id": "particle-ai/particle-1:free",
+   "name": "Particle AI: Particle-1 (free)",
+   "created": 1793207893,
+   "context_length": 1048576
+  },
+  {
    "id": "perceptron/perceptron-mk1",
    "name": "Perceptron: Perceptron Mk1",
    "created": 1778597029,
@@ -2211,9 +2217,9 @@
    "context_length": 262144
   },
   {
-   "id": "recursive/flint-v1.0:free",
-   "name": "Recursive: Flint (free)",
-   "created": 1792622765,
+   "id": "recursive/flint-v1.1:free",
+   "name": "Recursive: Flint 1.1 (free)",
+   "created": 1796248465,
    "context_length": 262144
   },
   {
@@ -2311,12 +2317,6 @@
    "name": "StepFun: Step 5",
    "created": 1796019325,
    "context_length": 1000000
-  },
-  {
-   "id": "stepfun/step-5-preview",
-   "name": "StepFun: Step 5 Preview",
-   "created": 1791462849,
-   "context_length": 262144
   },
   {
    "id": "tencent/hy-mt2-1.8b",
@@ -2430,12 +2430,6 @@
    "id": "upstage/solar-mini-4-5",
    "name": "Upstage: Solar Mini 4.5",
    "created": 1795562304,
-   "context_length": 524288
-  },
-  {
-   "id": "upstage/solar-mini4",
-   "name": "Upstage: Solar Mini 4",
-   "created": 1790160358,
    "context_length": 524288
   },
   {
@@ -2568,7 +2562,7 @@
    "id": "z-ai/glm-4.7",
    "name": "Z.ai: GLM 4.7",
    "created": 1766378014,
-   "context_length": 204800
+   "context_length": 202752
   },
   {
    "id": "z-ai/glm-4.7-flash",
@@ -2615,6 +2609,12 @@
   {
    "id": "z-ai/glm-5.3-flash:batch",
    "name": "Z.ai: GLM 5.3 Flash (batch)",
+   "created": 1787752741,
+   "context_length": 1048576
+  },
+  {
+   "id": "z-ai/glm-5.3-flash:tee",
+   "name": "Z.ai: GLM 5.3 Flash (TEE)",
    "created": 1787752741,
    "context_length": 1048576
   },
@@ -2681,6 +2681,12 @@
   {
    "id": "~deepseek/deepseek-flash-latest",
    "name": "DeepSeek: DeepSeek Flash Latest",
+   "created": 1789399150,
+   "context_length": 1048576
+  },
+  {
+   "id": "~deepseek/deepseek-flash-latest:tee",
+   "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
    "created": 1789399150,
    "context_length": 1048576
   },
@@ -2769,6 +2775,12 @@
    "context_length": 1050000
   },
   {
+   "id": "~recursive/flint-latest:free",
+   "name": "Recursive: Flint Latest (free)",
+   "created": 1796252847,
+   "context_length": 262144
+  },
+  {
    "id": "~unbiased/pareto-latest",
    "name": "Pareto Latest",
    "created": 1791933050,
@@ -2783,6 +2795,12 @@
   {
    "id": "~z-ai/glm-flash-latest",
    "name": "Z.ai: GLM Flash Latest",
+   "created": 1787817633,
+   "context_length": 1048576
+  },
+  {
+   "id": "~z-ai/glm-flash-latest:tee",
+   "name": "Z.ai: GLM Flash Latest (TEE)",
    "created": 1787817633,
    "context_length": 1048576
   },

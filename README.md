@@ -107,25 +107,31 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-02T13:57:04+00:00 UTC)
+## Current status (2026-12-03T09:29:13+00:00 UTC)
 
-465 models polled, 1397 inference endpoints:
-up 1008, degraded 39, down 10, idle 340.
+468 models polled, 1390 inference endpoints:
+up 988, degraded 55, down 17, idle 330.
 
-Currently down (10):
+Currently down (17):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 36% | 0% |
-| `deepseek/deepseek-r1-0528` | `featherless/fp4` | Featherless | 0% | n/a |
-| `deepseek/deepseek-v4.1-flash-1017` | `particle-ai/us/flex` | Particle AI | 30% | 0% |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 47% | 100% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 50% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 12% | 25% |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
+| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 0% | 0% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | n/a | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 52% | 100% |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 44% | 80% |
+| `google/gemini-4-carbon` | `google-vertex/global` | Google | 47% | 20% |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 33% | 50% |
-| `z-ai/glm-5.3` | `novita/fp8` | Novita | 63% | 60% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 25% | 0% |
+| `ibm-granite/granite-4.2-8b` | `deepinfra/bf16` | DeepInfra | 32% | 0% |
+| `moonshotai/kimi-k2.6` | `chutes/int4` | Chutes | 48% | 50% |
+| `moonshotai/kimi-k2.6` | `crusoe/bf16` | Crusoe | 60% | 80% |
+| `moonshotai/kimi-k2.6` | `venice/int4` | Venice | 61% | 20% |
+| `moonshotai/kimi-k3.1-pro` | `makora` | Makora | 57% | n/a |
+| `perplexity/sonar-deep-research` | `perplexity` | Perplexity | 0% | n/a |
+| plus 2 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
@@ -134,8 +140,6 @@ Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/
 ### Systemic events
 _Fleet-level changes extracted from the change logs every run; per-model churn is omitted._
 
-- **2026-11-23 21:31** — provider `relace` changed its status page.
-- **2026-11-24 16:16** — **3 models removed from the catalog in one poll**: `dots-studio/dots-3-note-preview:free`, `mistralai/mistral-medium-3`, `mistralai/mistral-medium-3.1`.
 - **2026-11-25 00:51** — **3 models added to the catalog in one poll**: `upstage/solar-mini-4-5`, `upstage/solar-pro-4-contributor`, `xiaomi/mimo-v2.6-flash-mopd`.
 - **2026-11-25 19:25** — **3 models removed from the catalog in one poll**: `unbiased/pareto-26.10`, `unbiased/pareto-26.10-preview`, `unbiased/pareto-26.9`.
 - **2026-11-25 23:40** — **4 models added to the catalog in one poll**: `mistralai/codestral-2508:batch`, `mistralai/ministral-8b-2512:batch`, `mistralai/mistral-large-2512:batch`, `mistralai/mistral-small-2603:batch`.
@@ -146,6 +150,8 @@ _Fleet-level changes extracted from the change logs every run; per-model churn i
 - **2026-11-30 23:27** — **3 models added to the catalog in one poll**: `~google/gemini-carbon-latest`, `~google/gemini-hydrogen-latest`, `~google/gemini-neon-latest`.
 - **2026-12-01 16:14** — **4 models removed from the catalog in one poll**: `google/gemini-2.5-flash`, `google/gemini-2.5-pro`, `openai/gpt-5-image-mini`, `sao10k/l3.1-euryale-70b`.
 - **2026-12-02 13:57** — **4 models removed from the catalog in one poll**: `openai/gpt-4-turbo:batch`, `openai/gpt-4.1-nano:batch`, `openai/o3-mini:batch`, `openai/o4-mini:batch`.
+- **2026-12-03 09:29** — **7 models added to the catalog in one poll**: `deepseek/deepseek-v4.1-flash-1017:tee`, `particle-ai/particle-1:free`, `recursive/flint-v1.1:free`, `z-ai/glm-5.3-flash:tee`, `~deepseek/deepseek-flash-latest:tee`, `~recursive/flint-latest:free`, `~z-ai/glm-flash-latest:tee`.
+- **2026-12-03 09:29** — **4 models removed from the catalog in one poll**: `moonshotai/kimi-k2-0905`, `recursive/flint-v1.0:free`, `stepfun/step-5-preview`, `upstage/solar-mini4`.
 
 Full logs: [`status/model_changes.jsonl`](status/model_changes.jsonl), [`status/provider_changes.jsonl`](status/provider_changes.jsonl).
 
