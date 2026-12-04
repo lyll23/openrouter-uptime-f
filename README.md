@@ -107,31 +107,22 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-03T16:40:17+00:00 UTC)
+## Current status (2026-12-04T06:59:36+00:00 UTC)
 
-468 models polled, 1388 inference endpoints:
-up 993, degraded 34, down 22, idle 339.
+468 models polled, 1381 inference endpoints:
+up 990, degraded 32, down 7, idle 352.
 
-Currently down (22):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 54% | 0% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 66% | 100% |
-| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 33% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 36% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 23% | 40% |
-| `google/gemini-4-argon` | `google-vertex/global` | Google | 0% | 0% |
-| `google/gemini-4-carbon` | `google-vertex/global/priority` | Google | 0% | n/a |
-| `google/gemini-4-neon` | `google-ai-studio/flex` | Google AI Studio | 0% | 0% |
-| `google/gemini-4-neon` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `deepseek/deepseek-v4-pro` | `deepinfra/fp8/priority` | DeepInfra | 89% | 100% |
+| `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | 0% | n/a |
+| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | n/a |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 14% | 0% |
-| `minimax/minimax-m3` | `deepinfra/fp8/flex` | DeepInfra | 59% | 0% |
-| `moonshotai/kimi-k2.6` | `chutes/int4` | Chutes | 44% | 40% |
-| plus 7 more | | | | |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `qwen/qwen3.5-plus-20260420` | `alibaba` | Alibaba | 0% | 0% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
@@ -140,7 +131,6 @@ Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/
 ### Systemic events
 _Fleet-level changes extracted from the change logs every run; per-model churn is omitted._
 
-- **2026-11-25 00:51** — **3 models added to the catalog in one poll**: `upstage/solar-mini-4-5`, `upstage/solar-pro-4-contributor`, `xiaomi/mimo-v2.6-flash-mopd`.
 - **2026-11-25 19:25** — **3 models removed from the catalog in one poll**: `unbiased/pareto-26.10`, `unbiased/pareto-26.10-preview`, `unbiased/pareto-26.9`.
 - **2026-11-25 23:40** — **4 models added to the catalog in one poll**: `mistralai/codestral-2508:batch`, `mistralai/ministral-8b-2512:batch`, `mistralai/mistral-large-2512:batch`, `mistralai/mistral-small-2603:batch`.
 - **2026-11-26 19:07** — **3 models added to the catalog in one poll**: `inclusionai/lingsante-3.1-air-vl`, `moonshotai/kimi-k2`, `moonshotai/kimi-k2-0905`.
@@ -152,6 +142,7 @@ _Fleet-level changes extracted from the change logs every run; per-model churn i
 - **2026-12-02 13:57** — **4 models removed from the catalog in one poll**: `openai/gpt-4-turbo:batch`, `openai/gpt-4.1-nano:batch`, `openai/o3-mini:batch`, `openai/o4-mini:batch`.
 - **2026-12-03 09:29** — **7 models added to the catalog in one poll**: `deepseek/deepseek-v4.1-flash-1017:tee`, `particle-ai/particle-1:free`, `recursive/flint-v1.1:free`, `z-ai/glm-5.3-flash:tee`, `~deepseek/deepseek-flash-latest:tee`, `~recursive/flint-latest:free`, `~z-ai/glm-flash-latest:tee`.
 - **2026-12-03 09:29** — **4 models removed from the catalog in one poll**: `moonshotai/kimi-k2-0905`, `recursive/flint-v1.0:free`, `stepfun/step-5-preview`, `upstage/solar-mini4`.
+- **2026-12-04 06:59** — provider `celeris` changed its status page.
 
 Full logs: [`status/model_changes.jsonl`](status/model_changes.jsonl), [`status/provider_changes.jsonl`](status/provider_changes.jsonl).
 
