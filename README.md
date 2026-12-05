@@ -107,25 +107,26 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-05T18:08:07+00:00 UTC)
+## Current status (2026-12-05T21:20:15+00:00 UTC)
 
-472 models polled, 1388 inference endpoints:
-up 974, degraded 18, down 10, idle 386.
+464 models polled, 1379 inference endpoints:
+up 966, degraded 31, down 11, idle 371.
 
-Currently down (10):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | n/a | n/a |
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4` | Sail Research | n/a | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 100% | n/a |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 11% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | n/a |
-| `z-ai/glm-5.4` | `primeintellect` | PrimeIntellect | 60% | 20% |
+| `google/gemini-4-neon` | `google-vertex/global` | Google | 7% | 0% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
+| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 18% | n/a |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | n/a |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | 0% |
+| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 77% | 60% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
@@ -134,7 +135,6 @@ Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/
 ### Systemic events
 _Fleet-level changes extracted from the change logs every run; per-model churn is omitted._
 
-- **2026-11-30 07:55** — **3 models removed from the catalog in one poll**: `inclusionai/ling-3.0-tiny`, `nvidia/nemotron-3.5-content-safety`, `z-ai/glm-5.2:batch`.
 - **2026-11-30 21:13** — **3 models added to the catalog in one poll**: `inclusionai/ling-3.2-air`, `stepfun/step-5`, `~moonshotai/kimi-pro-latest`.
 - **2026-11-30 21:13** — **6 models removed from the catalog in one poll**: `anthropic/claude-sonnet-4.5:batch`, `moondream/moondream3-preview`, `moondream/moondream3.1-9b-a2b`, `nex-agi/nex-n2.5-mini`, `nex-agi/nex-n2.5-pro`, `nex-agi/nex-n2.6`.
 - **2026-11-30 23:27** — **3 models added to the catalog in one poll**: `~google/gemini-carbon-latest`, `~google/gemini-hydrogen-latest`, `~google/gemini-neon-latest`.
@@ -146,6 +146,7 @@ _Fleet-level changes extracted from the change logs every run; per-model churn i
 - **2026-12-04 22:46** — **4 models added to the catalog in one poll**: `anthropic/claude-mythos-5`, `anthropic/claude-mythos-5.1`, `anthropic/claude-mythos-5.2`, `openai/gpt-5.6-cyber`.
 - **2026-12-04 22:46** — provider `cohere` changed its terms of service url.
 - **2026-12-05 01:03** — **3 models removed from the catalog in one poll**: `anthracite-org/magnum-v4-72b`, `mancer/weaver`, `undi95/remm-slerp-l2-13b`.
+- **2026-12-05 21:20** — **8 models removed from the catalog in one poll**: `mistralai/devstral-2512`, `mistralai/mistral-large`, `mistralai/mistral-large-2407`, `mistralai/mistral-saba`, `mistralai/mixtral-8x22b-instruct`, `openai/gpt-3.5-turbo-0613`, `openai/gpt-3.5-turbo-16k`, `openai/gpt-4`.
 
 Full logs: [`status/model_changes.jsonl`](status/model_changes.jsonl), [`status/provider_changes.jsonl`](status/provider_changes.jsonl).
 
