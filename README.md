@@ -107,21 +107,24 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-05T01:03:10+00:00 UTC)
+## Current status (2026-12-05T03:52:46+00:00 UTC)
 
-471 models polled, 1383 inference endpoints:
-up 965, degraded 31, down 6, idle 381.
+472 models polled, 1388 inference endpoints:
+up 959, degraded 27, down 9, idle 393.
 
-Currently down (6):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 90% | 60% |
-| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `openai/gpt-6.2-sol` | `azure` | Azure | 0% | 0% |
-| `openai/gpt-6.2-sol-pro` | `azure` | Azure | 0% | n/a |
-| `openai/gpt-oss-120b` | `together` | Together | 29% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 11% | 60% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | n/a | n/a |
+| `liquid/lfm-2.5-24b-a2b` | `liquid` | Liquid | 62% | 100% |
+| `mistralai/mistral-small-3.2-24b-instruct` | `venice/fp8` | Venice | 12% | n/a |
+| `openai/gpt-6.2-sol` | `azure` | Azure | 33% | 100% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | 0% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 20% | n/a |
+| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
