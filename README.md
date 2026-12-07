@@ -107,29 +107,30 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-07T09:55:16+00:00 UTC)
+## Current status (2026-12-07T22:58:56+00:00 UTC)
 
-464 models polled, 1387 inference endpoints:
-up 991, degraded 37, down 14, idle 345.
+470 models polled, 1374 inference endpoints:
+up 962, degraded 34, down 15, idle 363.
 
-Currently down (14):
+Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
+| `anthropic/claude-sonnet-5.5` | `azure/global` | Azure | 0% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | n/a | n/a |
-| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4` | Sail Research | n/a | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 47% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | n/a |
-| `meta/muse-spark-open` | `modal` | Modal | 30% | 100% |
-| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 10% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `makora` | Makora | 57% | 100% |
-| `openai/gpt-5.3-codex` | `openai` | OpenAI | 0% | n/a |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 0% | n/a |
-| `thinkingmachines/inkling-2-mini` | `relace/fp4` | Relace | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 47% | 80% |
+| `deepseek/deepseek-v4.1-flash` | `together/us` | Together | 17% | 0% |
+| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `google/gemma-4-31b-it` | `chutes/fp4` | Chutes | 57% | 100% |
+| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | n/a | n/a |
+| `inclusionai/ling-3.1-flash` | `antdigital/fp8` | Ant Digital | 33% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `doubleword/mxfp4` | Doubleword | 39% | n/a |
+| `thinkingmachines/inkling` | `together` | Together | 64% | n/a |
+| `thinkingmachines/inkling` | `together/us` | Together | 60% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 50% | n/a |
+| `x-ai/grok-4.20-multi-agent` | `xai` | xAI | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
@@ -138,7 +139,6 @@ Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/
 ### Systemic events
 _Fleet-level changes extracted from the change logs every run; per-model churn is omitted._
 
-- **2026-11-30 21:13** — **3 models added to the catalog in one poll**: `inclusionai/ling-3.2-air`, `stepfun/step-5`, `~moonshotai/kimi-pro-latest`.
 - **2026-11-30 21:13** — **6 models removed from the catalog in one poll**: `anthropic/claude-sonnet-4.5:batch`, `moondream/moondream3-preview`, `moondream/moondream3.1-9b-a2b`, `nex-agi/nex-n2.5-mini`, `nex-agi/nex-n2.5-pro`, `nex-agi/nex-n2.6`.
 - **2026-11-30 23:27** — **3 models added to the catalog in one poll**: `~google/gemini-carbon-latest`, `~google/gemini-hydrogen-latest`, `~google/gemini-neon-latest`.
 - **2026-12-01 16:14** — **4 models removed from the catalog in one poll**: `google/gemini-2.5-flash`, `google/gemini-2.5-pro`, `openai/gpt-5-image-mini`, `sao10k/l3.1-euryale-70b`.
@@ -150,6 +150,7 @@ _Fleet-level changes extracted from the change logs every run; per-model churn i
 - **2026-12-04 22:46** — provider `cohere` changed its terms of service url.
 - **2026-12-05 01:03** — **3 models removed from the catalog in one poll**: `anthracite-org/magnum-v4-72b`, `mancer/weaver`, `undi95/remm-slerp-l2-13b`.
 - **2026-12-05 21:20** — **8 models removed from the catalog in one poll**: `mistralai/devstral-2512`, `mistralai/mistral-large`, `mistralai/mistral-large-2407`, `mistralai/mistral-saba`, `mistralai/mixtral-8x22b-instruct`, `openai/gpt-3.5-turbo-0613`, `openai/gpt-3.5-turbo-16k`, `openai/gpt-4`.
+- **2026-12-07 22:58** — **6 models added to the catalog in one poll**: `google/gemma-4-26b-a4b-it:tee`, `inclusionai/ling-3.2-flash`, `qwen/qwen4-35b-a3b:tee`, `thinkingmachines/inkling-2-mini:tee`, `z-ai/glm-5.1:tee`, `z-ai/glm-5.2:tee`.
 
 Full logs: [`status/model_changes.jsonl`](status/model_changes.jsonl), [`status/provider_changes.jsonl`](status/provider_changes.jsonl).
 
