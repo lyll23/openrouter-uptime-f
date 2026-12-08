@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-07T23:44:48+00:00",
- "count": 470,
+ "generated": "2026-12-08T08:17:13+00:00",
+ "count": 471,
  "models": [
   {
    "id": "aion-labs/aion-2.0",
@@ -61,12 +61,6 @@
    "name": "Amazon: Nova Micro 1.0",
    "created": 1733437237,
    "context_length": 128000
-  },
-  {
-   "id": "amazon/nova-premier-v1",
-   "name": "Amazon: Nova Premier 1.0",
-   "created": 1761950332,
-   "context_length": 1000000
   },
   {
    "id": "amazon/nova-pro-v1",
@@ -537,6 +531,12 @@
    "context_length": 65536
   },
   {
+   "id": "google/gemini-3.1-flash-lite-image:batch",
+   "name": "Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) (batch)",
+   "created": 1782837225,
+   "context_length": 65536
+  },
+  {
    "id": "google/gemini-3.1-flash-lite-preview",
    "name": "Google: Gemini 3.1 Flash Lite Preview",
    "created": 1772512673,
@@ -677,6 +677,12 @@
   {
    "id": "google/gemini-nano-banana-2.1",
    "name": "Google: Nano Banana 2.1",
+   "created": 1791300825,
+   "context_length": 65536
+  },
+  {
+   "id": "google/gemini-nano-banana-2.1:batch",
+   "name": "Google: Nano Banana 2.1 (batch)",
    "created": 1791300825,
    "context_length": 65536
   },
@@ -1212,7 +1218,7 @@
    "id": "nvidia/nemotron-3.5-lightning",
    "name": "NVIDIA: Nemotron 3.5 Lightning",
    "created": 1786452751,
-   "context_length": 262144
+   "context_length": 1048576
   },
   {
    "id": "nvidia/nemotron-3.5-lightning:free",
