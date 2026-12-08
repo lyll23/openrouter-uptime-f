@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-08T08:38:43+00:00",
- "count": 471,
+ "generated": "2026-12-08T20:33:13+00:00",
+ "count": 476,
  "models": [
   {
    "id": "aion-labs/aion-2.0",
@@ -41,6 +41,12 @@
   {
    "id": "amazon/ergo-1.0",
    "name": "Amazon Ergo",
+   "created": 1796147413,
+   "context_length": 1048576
+  },
+  {
+   "id": "amazon/ergo-1.0:tee",
+   "name": "Amazon Ergo (TEE)",
    "created": 1796147413,
    "context_length": 1048576
   },
@@ -687,6 +693,12 @@
    "context_length": 65536
   },
   {
+   "id": "google/gemini-nano-banana-3",
+   "name": "Google: Nano Banana 3",
+   "created": 1796749366,
+   "context_length": 131072
+  },
+  {
    "id": "google/gemini-omni-1.1-flash",
    "name": "Google: Gemini Omni 1.1 Flash",
    "created": 1793825668,
@@ -751,6 +763,12 @@
    "name": "Google: Gemma 4 31B (free)",
    "created": 1775148486,
    "context_length": 262144
+  },
+  {
+   "id": "google/gemma-4-31b-it:tee",
+   "name": "Google: Gemma 4 31B (TEE)",
+   "created": 1775148486,
+   "context_length": 131072
   },
   {
    "id": "google/lyria-3-clip-preview",
@@ -894,6 +912,12 @@
    "id": "meta/muse-ember",
    "name": "Meta: Muse Ember",
    "created": 1794247648,
+   "context_length": 1048576
+  },
+  {
+   "id": "meta/muse-ember-1.1:free",
+   "name": "Meta: Muse Ember 1.1 (free)",
+   "created": 1796741635,
    "context_length": 1048576
   },
   {
@@ -2061,6 +2085,12 @@
    "context_length": 262144
   },
   {
+   "id": "qwen/qwen3.5-27b:tee",
+   "name": "Qwen: Qwen3.5-27B (TEE)",
+   "created": 1772053810,
+   "context_length": 262144
+  },
+  {
    "id": "qwen/qwen3.5-35b-a3b",
    "name": "Qwen: Qwen3.5-35B-A3B",
    "created": 1772053822,
@@ -2099,6 +2129,12 @@
   {
    "id": "qwen/qwen3.6-27b",
    "name": "Qwen: Qwen3.6 27B",
+   "created": 1777255064,
+   "context_length": 262144
+  },
+  {
+   "id": "qwen/qwen3.6-27b:tee",
+   "name": "Qwen: Qwen3.6 27B (TEE)",
    "created": 1777255064,
    "context_length": 262144
   },
@@ -2159,6 +2195,12 @@
   {
    "id": "qwen/qwen3.8-27b:batch",
    "name": "Qwen: Qwen3.8 27B (batch)",
+   "created": 1786722910,
+   "context_length": 262144
+  },
+  {
+   "id": "qwen/qwen3.8-27b:tee",
+   "name": "Qwen: Qwen3.8 27B (TEE)",
    "created": 1786722910,
    "context_length": 262144
   },
@@ -2305,12 +2347,6 @@
    "name": "ScaleDown: Toolcall (free)",
    "created": 1796133865,
    "context_length": 1000000
-  },
-  {
-   "id": "stealth/tinsel-alpha",
-   "name": "Tinsel Alpha",
-   "created": 1796352012,
-   "context_length": 1048576
   },
   {
    "id": "stepfun/step-3.7-flash",
@@ -2603,12 +2639,6 @@
   {
    "id": "z-ai/glm-5.2",
    "name": "Z.ai: GLM 5.2",
-   "created": 1781631930,
-   "context_length": 1048576
-  },
-  {
-   "id": "z-ai/glm-5.2:tee",
-   "name": "Z.ai: GLM 5.2 (TEE)",
    "created": 1781631930,
    "context_length": 1048576
   },

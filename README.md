@@ -107,31 +107,23 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-08T08:38:43+00:00 UTC)
+## Current status (2026-12-08T20:33:13+00:00 UTC)
 
-471 models polled, 1377 inference endpoints:
-up 985, degraded 31, down 16, idle 345.
+476 models polled, 1382 inference endpoints:
+up 988, degraded 33, down 8, idle 353.
 
-Currently down (16):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 33% | n/a |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 52% | 100% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 60% | 100% |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 50% | 100% |
-| `google/gemini-4-hydrogen` | `google-ai-studio/flex` | Google AI Studio | 23% | 20% |
-| `google/gemini-4-hydrogen` | `google-ai-studio` | Google AI Studio | 50% | 80% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | n/a |
-| `openai/gpt-5-image` | `openai` | OpenAI | 0% | n/a |
-| `openai/gpt-6-sol` | `openai` | OpenAI | 27% | 80% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 33% | 100% |
-| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 64% | 100% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 10% | 50% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 7% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | 100% |
+| `qwen/qwen4-35b-a3b` | `chutes/fp4` | Chutes | 0% | n/a |
+| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 0% | 0% |
 | `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `x-ai/grok-4.7` | `amazon-bedrock/global` | Amazon Bedrock | 46% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 25% | n/a |
-| plus 1 more | | | | |
+| `xiaomi/mimo-v2.6-flash` | `darkbloom/fp4` | Darkbloom | 80% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
@@ -140,7 +132,6 @@ Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/
 ### Systemic events
 _Fleet-level changes extracted from the change logs every run; per-model churn is omitted._
 
-- **2026-11-30 21:13** — **6 models removed from the catalog in one poll**: `anthropic/claude-sonnet-4.5:batch`, `moondream/moondream3-preview`, `moondream/moondream3.1-9b-a2b`, `nex-agi/nex-n2.5-mini`, `nex-agi/nex-n2.5-pro`, `nex-agi/nex-n2.6`.
 - **2026-11-30 23:27** — **3 models added to the catalog in one poll**: `~google/gemini-carbon-latest`, `~google/gemini-hydrogen-latest`, `~google/gemini-neon-latest`.
 - **2026-12-01 16:14** — **4 models removed from the catalog in one poll**: `google/gemini-2.5-flash`, `google/gemini-2.5-pro`, `openai/gpt-5-image-mini`, `sao10k/l3.1-euryale-70b`.
 - **2026-12-02 13:57** — **4 models removed from the catalog in one poll**: `openai/gpt-4-turbo:batch`, `openai/gpt-4.1-nano:batch`, `openai/o3-mini:batch`, `openai/o4-mini:batch`.
@@ -152,6 +143,7 @@ _Fleet-level changes extracted from the change logs every run; per-model churn i
 - **2026-12-05 01:03** — **3 models removed from the catalog in one poll**: `anthracite-org/magnum-v4-72b`, `mancer/weaver`, `undi95/remm-slerp-l2-13b`.
 - **2026-12-05 21:20** — **8 models removed from the catalog in one poll**: `mistralai/devstral-2512`, `mistralai/mistral-large`, `mistralai/mistral-large-2407`, `mistralai/mistral-saba`, `mistralai/mixtral-8x22b-instruct`, `openai/gpt-3.5-turbo-0613`, `openai/gpt-3.5-turbo-16k`, `openai/gpt-4`.
 - **2026-12-07 22:58** — **6 models added to the catalog in one poll**: `google/gemma-4-26b-a4b-it:tee`, `inclusionai/ling-3.2-flash`, `qwen/qwen4-35b-a3b:tee`, `thinkingmachines/inkling-2-mini:tee`, `z-ai/glm-5.1:tee`, `z-ai/glm-5.2:tee`.
+- **2026-12-08 20:33** — **7 models added to the catalog in one poll**: `amazon/ergo-1.0:tee`, `google/gemini-nano-banana-3`, `google/gemma-4-31b-it:tee`, `meta/muse-ember-1.1:free`, `qwen/qwen3.5-27b:tee`, `qwen/qwen3.6-27b:tee`, `qwen/qwen3.8-27b:tee`.
 
 Full logs: [`status/model_changes.jsonl`](status/model_changes.jsonl), [`status/provider_changes.jsonl`](status/provider_changes.jsonl).
 
