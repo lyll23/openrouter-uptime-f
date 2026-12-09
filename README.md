@@ -107,25 +107,23 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-08T20:56:19+00:00 UTC)
+## Current status (2026-12-09T05:32:22+00:00 UTC)
 
-476 models polled, 1382 inference endpoints:
-up 1003, degraded 28, down 10, idle 341.
+476 models polled, 1381 inference endpoints:
+up 987, degraded 34, down 8, idle 352.
 
-Currently down (10):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 24% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 40% | 50% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 25% | 33% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 15% | 100% |
-| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `darkbloom/fp4` | Darkbloom | 71% | 67% |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 30% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 57% | 20% |
+| `google/gemini-3-flash-preview` | `google-vertex/global/flex` | Google | 47% | 100% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 73% | 100% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 59% | 75% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 8% | 100% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 7% | 33% |
+| `google/gemini-4-argon` | `google-ai-studio/priority` | Google AI Studio | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
