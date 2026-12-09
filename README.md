@@ -107,31 +107,31 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-09T19:20:29+00:00 UTC)
+## Current status (2026-12-09T21:17:33+00:00 UTC)
 
 475 models polled, 1386 inference endpoints:
-up 957, degraded 51, down 41, idle 337.
+up 960, degraded 35, down 33, idle 358.
 
-Currently down (41):
+Currently down (33):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `anthropic/claude-fable-5.1` | `azure` | Azure | 43% | 100% |
+| `anthropic/claude-fable-5.2` | `azure` | Azure | 40% | 100% |
+| `anthropic/claude-haiku-4.5` | `azure/global` | Azure | 14% | n/a |
+| `anthropic/claude-haiku-5.5` | `azure/global` | Azure | 40% | 100% |
+| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 38% | 100% |
+| `anthropic/claude-sonnet-5.5` | `azure/global` | Azure | 0% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4-pro-0813` | `alibaba` | Alibaba | 81% | n/a |
-| `deepseek/deepseek-v4.1-flash-1017` | `featherless/fp8` | Featherless | 0% | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 59% | n/a |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 44% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 46% | 50% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `moonshotai/kimi-k3` | `alibaba` | Alibaba | 67% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 78% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `alibaba/prime` | Alibaba | 42% | n/a |
-| `openai/gpt-6-sol` | `openai` | OpenAI | 0% | 0% |
-| `qwen/qwen-plus` | `alibaba` | Alibaba | 36% | n/a |
-| `qwen/qwen3.5-122b-a10b` | `alibaba` | Alibaba | 77% | 100% |
-| plus 26 more | | | | |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 50% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 10% | 0% |
+| `minimax/minimax-m3.1-flash` | `doubleword/nvfp4` | Doubleword | 40% | n/a |
+| `openai/gpt-5.1` | `azure` | Azure | n/a | n/a |
+| `openai/gpt-5.1-codex` | `azure` | Azure | 0% | n/a |
+| `openai/gpt-5.2` | `azure` | Azure | 0% | n/a |
+| `openai/gpt-5.4` | `azure` | Azure | 35% | 100% |
+| plus 18 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
