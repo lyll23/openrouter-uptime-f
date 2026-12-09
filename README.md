@@ -107,23 +107,20 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-09T05:32:22+00:00 UTC)
+## Current status (2026-12-09T05:53:47+00:00 UTC)
 
 476 models polled, 1381 inference endpoints:
-up 987, degraded 34, down 8, idle 352.
+up 985, degraded 31, down 5, idle 360.
 
-Currently down (8):
+Currently down (5):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemini-3-flash-preview` | `google-vertex/global/flex` | Google | 47% | 100% |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 73% | 100% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 59% | 75% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 8% | 100% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 7% | 33% |
-| `google/gemini-4-argon` | `google-ai-studio/priority` | Google AI Studio | 0% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 17% | 0% |
+| `google/gemma-4-26b-a4b-it` | `siliconflow/fp8` | SiliconFlow | 94% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 80% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
