@@ -107,31 +107,24 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-09T21:17:33+00:00 UTC)
+## Current status (2026-12-10T08:22:59+00:00 UTC)
 
-475 models polled, 1386 inference endpoints:
-up 960, degraded 35, down 33, idle 358.
+474 models polled, 1399 inference endpoints:
+up 997, degraded 32, down 9, idle 361.
 
-Currently down (33):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-fable-5.1` | `azure` | Azure | 43% | 100% |
-| `anthropic/claude-fable-5.2` | `azure` | Azure | 40% | 100% |
-| `anthropic/claude-haiku-4.5` | `azure/global` | Azure | 14% | n/a |
-| `anthropic/claude-haiku-5.5` | `azure/global` | Azure | 40% | 100% |
-| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 38% | 100% |
 | `anthropic/claude-sonnet-5.5` | `azure/global` | Azure | 0% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 50% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 10% | 0% |
-| `minimax/minimax-m3.1-flash` | `doubleword/nvfp4` | Doubleword | 40% | n/a |
-| `openai/gpt-5.1` | `azure` | Azure | n/a | n/a |
-| `openai/gpt-5.1-codex` | `azure` | Azure | 0% | n/a |
-| `openai/gpt-5.2` | `azure` | Azure | 0% | n/a |
-| `openai/gpt-5.4` | `azure` | Azure | 35% | 100% |
-| plus 18 more | | | | |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | n/a | n/a |
+| `openai/gpt-6-sol` | `openai` | OpenAI | 23% | 100% |
+| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 70% | 100% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 0% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 77% | 100% |
+| `z-ai/glm-5.2` | `deepinfra/fp4/flex` | DeepInfra | 55% | 80% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
@@ -140,9 +133,6 @@ Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/
 ### Systemic events
 _Fleet-level changes extracted from the change logs every run; per-model churn is omitted._
 
-- **2026-11-30 23:27** — **3 models added to the catalog in one poll**: `~google/gemini-carbon-latest`, `~google/gemini-hydrogen-latest`, `~google/gemini-neon-latest`.
-- **2026-12-01 16:14** — **4 models removed from the catalog in one poll**: `google/gemini-2.5-flash`, `google/gemini-2.5-pro`, `openai/gpt-5-image-mini`, `sao10k/l3.1-euryale-70b`.
-- **2026-12-02 13:57** — **4 models removed from the catalog in one poll**: `openai/gpt-4-turbo:batch`, `openai/gpt-4.1-nano:batch`, `openai/o3-mini:batch`, `openai/o4-mini:batch`.
 - **2026-12-03 09:29** — **7 models added to the catalog in one poll**: `deepseek/deepseek-v4.1-flash-1017:tee`, `particle-ai/particle-1:free`, `recursive/flint-v1.1:free`, `z-ai/glm-5.3-flash:tee`, `~deepseek/deepseek-flash-latest:tee`, `~recursive/flint-latest:free`, `~z-ai/glm-flash-latest:tee`.
 - **2026-12-03 09:29** — **4 models removed from the catalog in one poll**: `moonshotai/kimi-k2-0905`, `recursive/flint-v1.0:free`, `stepfun/step-5-preview`, `upstage/solar-mini4`.
 - **2026-12-04 06:59** — provider `celeris` changed its status page.
@@ -152,6 +142,9 @@ _Fleet-level changes extracted from the change logs every run; per-model churn i
 - **2026-12-05 21:20** — **8 models removed from the catalog in one poll**: `mistralai/devstral-2512`, `mistralai/mistral-large`, `mistralai/mistral-large-2407`, `mistralai/mistral-saba`, `mistralai/mixtral-8x22b-instruct`, `openai/gpt-3.5-turbo-0613`, `openai/gpt-3.5-turbo-16k`, `openai/gpt-4`.
 - **2026-12-07 22:58** — **6 models added to the catalog in one poll**: `google/gemma-4-26b-a4b-it:tee`, `inclusionai/ling-3.2-flash`, `qwen/qwen4-35b-a3b:tee`, `thinkingmachines/inkling-2-mini:tee`, `z-ai/glm-5.1:tee`, `z-ai/glm-5.2:tee`.
 - **2026-12-08 20:33** — **7 models added to the catalog in one poll**: `amazon/ergo-1.0:tee`, `google/gemini-nano-banana-3`, `google/gemma-4-31b-it:tee`, `meta/muse-ember-1.1:free`, `qwen/qwen3.5-27b:tee`, `qwen/qwen3.6-27b:tee`, `qwen/qwen3.8-27b:tee`.
+- **2026-12-10 08:22** — provider `hyperbolic` changed its terms of service url.
+- **2026-12-10 08:22** — provider `hyperbolic` changed its privacy policy url.
+- **2026-12-10 08:22** — provider `hyperbolic` changed its status page.
 
 Full logs: [`status/model_changes.jsonl`](status/model_changes.jsonl), [`status/provider_changes.jsonl`](status/provider_changes.jsonl).
 
