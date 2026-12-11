@@ -107,24 +107,21 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-11T01:55:21+00:00 UTC)
+## Current status (2026-12-11T03:35:47+00:00 UTC)
 
-474 models polled, 1405 inference endpoints:
-up 970, degraded 38, down 9, idle 388.
+474 models polled, 1406 inference endpoints:
+up 962, degraded 37, down 6, idle 401.
 
-Currently down (9):
+Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | n/a | n/a |
-| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4` | Sail Research | 11% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `fireworks/us/spot` | Fireworks | 0% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `kt` | KT | 29% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `primalabs/mxfp4` | PrimaLabs | 0% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 0% | n/a |
-| `openai/gpt-6.2-sol` | `amazon-bedrock/global` | Amazon Bedrock | 25% | 0% |
-| `qwen/qwen4-max` | `alibaba/us-east-1` | Alibaba | 27% | 0% |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 25% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 20% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4` | Sail Research | 5% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 33% | n/a |
+| `thinkingmachines/inkling` | `together/us` | Together | n/a | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 95% | 80% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
