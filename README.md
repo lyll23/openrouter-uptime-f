@@ -107,25 +107,27 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-14T08:00:17+00:00 UTC)
+## Current status (2026-12-14T23:16:28+00:00 UTC)
 
-466 models polled, 1407 inference endpoints:
-up 1008, degraded 28, down 10, idle 361.
+469 models polled, 1415 inference endpoints:
+up 1002, degraded 28, down 12, idle 373.
 
-Currently down (10):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-fable-5.2` | `anthropic/fast` | Anthropic | 62% | 40% |
 | `deepseek/deepseek-v4-pro-0813` | `wafer/us` | Wafer | 0% | 0% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 33% | n/a |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
-| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 90% | 100% |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 30% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 27% | 0% |
+| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `google/gemma-3-27b-it` | `nebius/fp8` | Nebius | 79% | 40% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 80% | 100% |
+| `qwen/qwen3.5-9b` | `together` | Together | 40% | 0% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 30% | 40% |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 50% | n/a |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 12% | 100% |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 20% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
@@ -134,7 +136,6 @@ Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/
 ### Systemic events
 _Fleet-level changes extracted from the change logs every run; per-model churn is omitted._
 
-- **2026-12-03 09:29** — **4 models removed from the catalog in one poll**: `moonshotai/kimi-k2-0905`, `recursive/flint-v1.0:free`, `stepfun/step-5-preview`, `upstage/solar-mini4`.
 - **2026-12-04 06:59** — provider `celeris` changed its status page.
 - **2026-12-04 22:46** — **4 models added to the catalog in one poll**: `anthropic/claude-mythos-5`, `anthropic/claude-mythos-5.1`, `anthropic/claude-mythos-5.2`, `openai/gpt-5.6-cyber`.
 - **2026-12-04 22:46** — provider `cohere` changed its terms of service url.
@@ -146,6 +147,7 @@ _Fleet-level changes extracted from the change logs every run; per-model churn i
 - **2026-12-10 08:22** — provider `hyperbolic` changed its privacy policy url.
 - **2026-12-10 08:22** — provider `hyperbolic` changed its status page.
 - **2026-12-11 17:57** — **10 models removed from the catalog in one poll**: `openai/gpt-5-image`, `openai/gpt-5-mini:batch`, `openai/gpt-5-nano:batch`, `openai/gpt-5-pro`, `openai/gpt-5-pro:batch`, `openai/gpt-5:batch`, `openai/o3`, `openai/o3-pro`, +2 more.
+- **2026-12-14 23:16** — **3 models added to the catalog in one poll**: `deepseek/deepseek-v4.1-flash-1214`, `z-ai/glm-5.3:free`, `~z-ai/glm-latest:free`.
 
 Full logs: [`status/model_changes.jsonl`](status/model_changes.jsonl), [`status/provider_changes.jsonl`](status/provider_changes.jsonl).
 

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14T08:00:17+00:00",
- "count": 466,
+ "generated": "2026-12-14T23:16:28+00:00",
+ "count": 469,
  "models": [
   {
    "id": "aion-labs/aion-2.0",
@@ -450,6 +450,12 @@
    "id": "deepseek/deepseek-v4.1-flash-1017:tee",
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
    "created": 1792225624,
+   "context_length": 1048576
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+   "created": 1797250980,
    "context_length": 1048576
   },
   {
@@ -2631,6 +2637,12 @@
    "context_length": 1048576
   },
   {
+   "id": "z-ai/glm-5.3:free",
+   "name": "Z.ai: GLM 5.3 (free)",
+   "created": 1787086655,
+   "context_length": 1048576
+  },
+  {
    "id": "z-ai/glm-5.4",
    "name": "Z.ai: GLM 5.4",
    "created": 1796186836,
@@ -2795,6 +2807,12 @@
   {
    "id": "~z-ai/glm-latest",
    "name": "Z.ai: GLM Latest",
+   "created": 1787151053,
+   "context_length": 1048576
+  },
+  {
+   "id": "~z-ai/glm-latest:free",
+   "name": "Z.ai: GLM Latest (free)",
    "created": 1787151053,
    "context_length": 1048576
   }
