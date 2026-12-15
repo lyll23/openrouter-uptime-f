@@ -107,29 +107,28 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-15T05:18:14+00:00 UTC)
+## Current status (2026-12-15T16:51:37+00:00 UTC)
 
-469 models polled, 1438 inference endpoints:
-up 1028, degraded 32, down 14, idle 364.
+469 models polled, 1440 inference endpoints:
+up 1044, degraded 28, down 13, idle 355.
 
-Currently down (14):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemma-4-31b-it` | `akashml/fp4` | AkashML | 0% | 0% |
-| `inclusionai/ling-3.0-flash` | `deepinfra/fp4` | DeepInfra | 0% | 0% |
-| `inclusionai/ling-3.0-flash-vl` | `deepinfra/fp4` | DeepInfra | 0% | 0% |
-| `meta-llama/llama-3.3-70b-instruct` | `akashml/fp8` | AkashML | 0% | 0% |
-| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-2` | Amazon Bedrock | n/a | n/a |
-| `openai/gpt-oss-20b` | `akashml/fp4` | AkashML | 0% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 100% | n/a |
-| `qwen/qwen3.8-flash` | `featherless/fp8` | Featherless | 71% | 100% |
+| `cohere/command-r-08-2024` | `cohere` | Cohere | 0% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 29% | 50% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
+| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 73% | 100% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 7% | 40% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 10% | 60% |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 50% | 100% |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 3% | 25% |
+| `tencent/hy4-flash` | `deepinfra/fp8` | DeepInfra | 60% | 0% |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 50% | 0% |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 12% | 25% |
-| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 10% | 60% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 33% | 0% |
+| `x-ai/grok-4.20-multi-agent` | `xai` | xAI | n/a | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
