@@ -107,28 +107,30 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-16T21:48:22+00:00 UTC)
+## Current status (2026-12-17T00:33:41+00:00 UTC)
 
-473 models polled, 1465 inference endpoints:
-up 1069, degraded 26, down 13, idle 357.
+473 models polled, 1470 inference endpoints:
+up 1077, degraded 21, down 15, idle 357.
 
-Currently down (13):
+Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1214` | `stepfun/fp8` | StepFun | 77% | 100% |
-| `deepseek/deepseek-v4.1-flash-1214` | `cohere/fp8` | Cohere | 53% | 100% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | 100% |
+| `deepseek/deepseek-v4-pro-0813` | `inworld` | Inworld | 0% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
+| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 67% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-4-argon` | `google-vertex/global/priority` | Google | 0% | n/a |
 | `meta/muse-spark-1.2-contributor` | `meta` | Meta | 0% | 0% |
 | `meta/muse-spark-1.3-contributor` | `meta` | Meta | 0% | 0% |
-| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 0% | n/a |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 50% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | n/a | n/a |
-| `openai/gpt-oss-120b` | `together` | Together | n/a | n/a |
-| `qwen/qwen3.5-9b` | `together` | Together | 67% | 0% |
-| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 75% | n/a |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 11% | n/a |
+| `moonshotai/kimi-k3` | `relace/fp4` | Relace | 0% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `relace/prime` | Relace | n/a | n/a |
+| `moonshotai/kimi-k3.1-pro` | `relace/fp4` | Relace | n/a | n/a |
+| `openai/gpt-6.1-sol` | `openai/flex` | OpenAI | 40% | 0% |
+| `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
+| `z-ai/glm-5.3-flash` | `cohere/nvfp4` | Cohere | 90% | 40% |
+| `z-ai/glm-5.3-flash` | `fireworks/us/spot` | Fireworks | 90% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
