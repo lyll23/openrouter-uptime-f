@@ -107,30 +107,29 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-17T16:40:16+00:00 UTC)
+## Current status (2026-12-17T18:41:13+00:00 UTC)
 
-473 models polled, 1473 inference endpoints:
-up 1070, degraded 47, down 15, idle 341.
+473 models polled, 1470 inference endpoints:
+up 1059, degraded 31, down 14, idle 366.
 
-Currently down (15):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash` | `siliconflow/fp8` | SiliconFlow | 57% | 100% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 53% | 75% |
-| `deepseek/deepseek-v4.1-flash-1214` | `fireworks/us` | Fireworks | 80% | 0% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 38% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 50% | 50% |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 27% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 62% | 60% |
+| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017` | `cohere/fp8` | Cohere | 0% | 0% |
+| `deepseek/deepseek-v4.1-flash-1214` | `inference-net/fp8` | InferenceNet | 48% | 0% |
+| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 17% | 20% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 61% | 75% |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 43% | 0% |
 | `meta/muse-spark-1.2-contributor` | `meta` | Meta | 0% | 0% |
 | `meta/muse-spark-1.3-contributor` | `meta` | Meta | 0% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `digitalocean` | DigitalOcean | 0% | n/a |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 17% | 20% |
-| `openai/gpt-6-luna` | `amazon-bedrock/global` | Amazon Bedrock | 57% | 100% |
-| `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `qwen/qwen3.5-9b` | `together` | Together | 17% | 0% |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 33% | 100% |
+| `openai/gpt-5.6-sol` | `amazon-bedrock/global` | Amazon Bedrock | 83% | n/a |
+| `openai/gpt-oss-120b` | `together` | Together | n/a | n/a |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 25% | n/a |
+| `qwen/qwen3.5-9b` | `together` | Together | 40% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
