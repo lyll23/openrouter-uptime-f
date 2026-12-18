@@ -107,25 +107,23 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-18T13:59:24+00:00 UTC)
+## Current status (2026-12-18T18:46:25+00:00 UTC)
 
-472 models polled, 1485 inference endpoints:
-up 1078, degraded 28, down 10, idle 369.
+476 models polled, 1492 inference endpoints:
+up 1105, degraded 28, down 8, idle 351.
 
-Currently down (10):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | n/a | n/a |
-| `google/gemini-3.6-flash` | `google-ai-studio/flex` | Google AI Studio | 33% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 5% | 100% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | 0% |
-| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `openai/gpt-5.6-sol` | `amazon-bedrock/global` | Amazon Bedrock | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash-1214:tee` | `tinfoil` | Tinfoil | 71% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 29% | 0% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
 | `openai/gpt-oss-120b` | `together` | Together | n/a | n/a |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 20% | n/a |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `z-ai/glm-5.3` | `fireworks/fast` | Fireworks | 0% | n/a |
+| `qwen/qwen3.5-9b` | `together` | Together | 53% | 50% |
+| `qwen/qwen3.6-27b` | `siliconflow/fp8` | SiliconFlow | 33% | n/a |
+| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 80% | n/a |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
@@ -134,7 +132,6 @@ Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/
 ### Systemic events
 _Fleet-level changes extracted from the change logs every run; per-model churn is omitted._
 
-- **2026-12-04 22:46** — **4 models added to the catalog in one poll**: `anthropic/claude-mythos-5`, `anthropic/claude-mythos-5.1`, `anthropic/claude-mythos-5.2`, `openai/gpt-5.6-cyber`.
 - **2026-12-04 22:46** — provider `cohere` changed its terms of service url.
 - **2026-12-05 01:03** — **3 models removed from the catalog in one poll**: `anthracite-org/magnum-v4-72b`, `mancer/weaver`, `undi95/remm-slerp-l2-13b`.
 - **2026-12-05 21:20** — **8 models removed from the catalog in one poll**: `mistralai/devstral-2512`, `mistralai/mistral-large`, `mistralai/mistral-large-2407`, `mistralai/mistral-saba`, `mistralai/mixtral-8x22b-instruct`, `openai/gpt-3.5-turbo-0613`, `openai/gpt-3.5-turbo-16k`, `openai/gpt-4`.
@@ -146,6 +143,7 @@ _Fleet-level changes extracted from the change logs every run; per-model churn i
 - **2026-12-11 17:57** — **10 models removed from the catalog in one poll**: `openai/gpt-5-image`, `openai/gpt-5-mini:batch`, `openai/gpt-5-nano:batch`, `openai/gpt-5-pro`, `openai/gpt-5-pro:batch`, `openai/gpt-5:batch`, `openai/o3`, `openai/o3-pro`, +2 more.
 - **2026-12-14 23:16** — **3 models added to the catalog in one poll**: `deepseek/deepseek-v4.1-flash-1214`, `z-ai/glm-5.3:free`, `~z-ai/glm-latest:free`.
 - **2026-12-16 01:19** — **4 models added to the catalog in one poll**: `google/lyria-4`, `juice/juice-1`, `qwen/qwen3.8-flash-next`, `scaledown/toolcall-fast:free`.
+- **2026-12-18 18:46** — **4 models added to the catalog in one poll**: `google/gemini-helium`, `google/gemini-helium:batch`, `nex-agi/nex-ic`, `~google/gemini-helium-latest`.
 
 Full logs: [`status/model_changes.jsonl`](status/model_changes.jsonl), [`status/provider_changes.jsonl`](status/provider_changes.jsonl).
 
