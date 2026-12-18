@@ -107,28 +107,23 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-18T00:45:08+00:00 UTC)
+## Current status (2026-12-18T01:42:18+00:00 UTC)
 
-471 models polled, 1475 inference endpoints:
-up 1056, degraded 26, down 13, idle 380.
+472 models polled, 1476 inference endpoints:
+up 1049, degraded 36, down 8, idle 383.
 
-Currently down (13):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/ergo-1.0` | `particle-ai/mxfp4` | Particle AI | 90% | n/a |
-| `amazon/ergo-1.0` | `morph/fp4` | Morph | 0% | 0% |
+| `amazon/ergo-1.0` | `morph/fp4` | Morph | n/a | n/a |
 | `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 60% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
-| `moonshotai/kimi-k3` | `chutes/mxfp4` | Chutes | 0% | n/a |
-| `openai/gpt-5` | `azure` | Azure | 73% | 20% |
-| `openai/gpt-oss-120b` | `together` | Together | 0% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 14% | 0% |
-| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 50% | n/a |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 76% | n/a |
-| `z-ai/glm-5.2` | `deepinfra/fp4/priority` | DeepInfra | 0% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/spot` | Fireworks | 50% | 100% |
+| `moonshotai/kimi-k3.1-pro` | `fireworks` | Fireworks | 0% | n/a |
+| `openai/gpt-5` | `azure` | Azure | 80% | 60% |
+| `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 62% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
