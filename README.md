@@ -107,23 +107,22 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-18T01:42:18+00:00 UTC)
+## Current status (2026-12-18T06:43:33+00:00 UTC)
 
-472 models polled, 1476 inference endpoints:
-up 1049, degraded 36, down 8, idle 383.
+472 models polled, 1481 inference endpoints:
+up 1057, degraded 29, down 7, idle 388.
 
-Currently down (8):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/ergo-1.0` | `morph/fp4` | Morph | n/a | n/a |
-| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `fireworks/spot` | Fireworks | 50% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `fireworks` | Fireworks | 0% | n/a |
-| `openai/gpt-5` | `azure` | Azure | 80% | 60% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 88% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 33% | n/a |
 | `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 62% | 100% |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `z-ai/glm-5.1` | `alibaba/fp8` | Alibaba | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
