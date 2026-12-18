@@ -107,24 +107,18 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-18T18:59:43+00:00 UTC)
+## Current status (2026-12-18T22:29:03+00:00 UTC)
 
-475 models polled, 1490 inference endpoints:
-up 1096, degraded 31, down 9, idle 354.
+477 models polled, 1495 inference endpoints:
+up 1093, degraded 33, down 3, idle 366.
 
-Currently down (9):
+Currently down (3):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1214:tee` | `tinfoil` | Tinfoil | 23% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 52% | 100% |
-| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 67% | 100% |
-| `moonshotai/kimi-k2.6` | `crusoe/bf16` | Crusoe | 62% | 20% |
-| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 60% | 0% |
+| `minimax/minimax-m3` | `coreweave/fp4` | CoreWeave | 21% | 0% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | n/a | n/a |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 92% | n/a |
+| `reflection/beam-1.0-501b-a23b` | `together/us` | Together | n/a | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
