@@ -107,18 +107,19 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-19T13:05:10+00:00 UTC)
+## Current status (2026-12-19T14:17:46+00:00 UTC)
 
-479 models polled, 1499 inference endpoints:
-up 1062, degraded 21, down 3, idle 413.
+479 models polled, 1500 inference endpoints:
+up 1065, degraded 26, down 4, idle 405.
 
-Currently down (3):
+Currently down (4):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
 | `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
-| `ricursiveai/ripple-65b-preview` | `together` | Together | 100% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
