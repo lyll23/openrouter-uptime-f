@@ -107,24 +107,26 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-19T17:34:17+00:00 UTC)
+## Current status (2026-12-19T18:32:50+00:00 UTC)
 
 479 models polled, 1501 inference endpoints:
-up 1058, degraded 26, down 9, idle 408.
+up 1058, degraded 22, down 11, idle 410.
 
-Currently down (9):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 53% | 20% |
-| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/flex` | Fireworks | n/a | n/a |
+| `cohere/command-r-08-2024` | `cohere` | Cohere | 0% | n/a |
+| `deepseek/deepseek-chat-v3-0324` | `siliconflow/fp8` | SiliconFlow | 30% | 40% |
+| `deepseek/deepseek-v4.1-flash-1017` | `tenstorrent/fp8` | Tenstorrent | 47% | 100% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | n/a |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | n/a | n/a |
 | `openai/gpt-5.6-luna` | `azure` | Azure | 7% | 40% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `openai/gpt-5.6-luna-pro` | `azure` | Azure | 0% | n/a |
+| `openai/gpt-6.2-sol` | `google-vertex/global` | Google | 33% | n/a |
 | `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 92% | 100% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 63% | 80% |
+| `reflection/beam-1.0-501b-a23b` | `together/us` | Together | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
