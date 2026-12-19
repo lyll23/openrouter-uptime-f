@@ -107,26 +107,25 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-19T02:17:25+00:00 UTC)
+## Current status (2026-12-19T06:55:10+00:00 UTC)
 
-475 models polled, 1491 inference endpoints:
-up 1031, degraded 21, down 11, idle 428.
+477 models polled, 1496 inference endpoints:
+up 1031, degraded 30, down 10, idle 425.
 
-Currently down (11):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 80% | 100% |
-| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 46% | 80% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/priority` | DeepInfra | 89% | 100% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 81% | n/a |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 30% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `qwen/qwen3.5-9b` | `together` | Together | 100% | 100% |
-| `qwen/qwen3.6-35b-a3b` | `primeintellect/fp8` | PrimeIntellect | 50% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 94% | 80% |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 39% | 25% |
-| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 0% | 0% |
+| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks/spot` | Fireworks | 0% | n/a |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 0% | 0% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 20% | n/a |
+| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | 100% | n/a |
+| `qwen/qwen3.5-9b` | `together` | Together | 12% | 0% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 53% | 60% |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 59% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
