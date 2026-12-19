@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18T22:29:03+00:00",
- "count": 477,
+ "generated": "2026-12-19T02:17:25+00:00",
+ "count": 475,
  "models": [
   {
    "id": "aion-labs/aion-2.0",
@@ -41,6 +41,12 @@
   {
    "id": "amazon/ergo-1.0",
    "name": "Amazon Ergo",
+   "created": 1796147413,
+   "context_length": 1048576
+  },
+  {
+   "id": "amazon/ergo-1.0:batch",
+   "name": "Amazon Ergo (batch)",
    "created": 1796147413,
    "context_length": 1048576
   },
@@ -798,7 +804,7 @@
    "id": "google/gemma-4-31b-it:tee",
    "name": "Google: Gemma 4 31B (TEE)",
    "created": 1775148486,
-   "context_length": 131072
+   "context_length": 262144
   },
   {
    "id": "google/lyria-3-clip-preview",
@@ -2559,22 +2565,10 @@
    "context_length": 1048576
   },
   {
-   "id": "z-ai/glm-4.5",
-   "name": "Z.ai: GLM 4.5",
-   "created": 1753471347,
-   "context_length": 131072
-  },
-  {
    "id": "z-ai/glm-4.5-air",
    "name": "Z.ai: GLM 4.5 Air",
    "created": 1753471258,
    "context_length": 131072
-  },
-  {
-   "id": "z-ai/glm-4.5v",
-   "name": "Z.ai: GLM 4.5V",
-   "created": 1754922288,
-   "context_length": 65536
   },
   {
    "id": "z-ai/glm-4.6",
@@ -2605,12 +2599,6 @@
    "name": "Z.ai: GLM 5",
    "created": 1770829182,
    "context_length": 204800
-  },
-  {
-   "id": "z-ai/glm-5-turbo",
-   "name": "Z.ai: GLM 5 Turbo",
-   "created": 1773583573,
-   "context_length": 202752
   },
   {
    "id": "z-ai/glm-5.1",

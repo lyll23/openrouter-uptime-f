@@ -107,18 +107,26 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-18T22:29:03+00:00 UTC)
+## Current status (2026-12-19T02:17:25+00:00 UTC)
 
-477 models polled, 1495 inference endpoints:
-up 1093, degraded 33, down 3, idle 366.
+475 models polled, 1491 inference endpoints:
+up 1031, degraded 21, down 11, idle 428.
 
-Currently down (3):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `minimax/minimax-m3` | `coreweave/fp4` | CoreWeave | 21% | 0% |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 80% | 100% |
+| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 46% | 80% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `reflection/beam-1.0-501b-a23b` | `together/us` | Together | n/a | n/a |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 30% | 0% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `qwen/qwen3.5-9b` | `together` | Together | 100% | 100% |
+| `qwen/qwen3.6-35b-a3b` | `primeintellect/fp8` | PrimeIntellect | 50% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 94% | 80% |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 39% | 25% |
+| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
@@ -127,7 +135,6 @@ Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/
 ### Systemic events
 _Fleet-level changes extracted from the change logs every run; per-model churn is omitted._
 
-- **2026-12-04 22:46** — provider `cohere` changed its terms of service url.
 - **2026-12-05 01:03** — **3 models removed from the catalog in one poll**: `anthracite-org/magnum-v4-72b`, `mancer/weaver`, `undi95/remm-slerp-l2-13b`.
 - **2026-12-05 21:20** — **8 models removed from the catalog in one poll**: `mistralai/devstral-2512`, `mistralai/mistral-large`, `mistralai/mistral-large-2407`, `mistralai/mistral-saba`, `mistralai/mixtral-8x22b-instruct`, `openai/gpt-3.5-turbo-0613`, `openai/gpt-3.5-turbo-16k`, `openai/gpt-4`.
 - **2026-12-07 22:58** — **6 models added to the catalog in one poll**: `google/gemma-4-26b-a4b-it:tee`, `inclusionai/ling-3.2-flash`, `qwen/qwen4-35b-a3b:tee`, `thinkingmachines/inkling-2-mini:tee`, `z-ai/glm-5.1:tee`, `z-ai/glm-5.2:tee`.
@@ -139,6 +146,7 @@ _Fleet-level changes extracted from the change logs every run; per-model churn i
 - **2026-12-14 23:16** — **3 models added to the catalog in one poll**: `deepseek/deepseek-v4.1-flash-1214`, `z-ai/glm-5.3:free`, `~z-ai/glm-latest:free`.
 - **2026-12-16 01:19** — **4 models added to the catalog in one poll**: `google/lyria-4`, `juice/juice-1`, `qwen/qwen3.8-flash-next`, `scaledown/toolcall-fast:free`.
 - **2026-12-18 18:46** — **4 models added to the catalog in one poll**: `google/gemini-helium`, `google/gemini-helium:batch`, `nex-agi/nex-ic`, `~google/gemini-helium-latest`.
+- **2026-12-19 02:17** — **3 models removed from the catalog in one poll**: `z-ai/glm-4.5`, `z-ai/glm-4.5v`, `z-ai/glm-5-turbo`.
 
 Full logs: [`status/model_changes.jsonl`](status/model_changes.jsonl), [`status/provider_changes.jsonl`](status/provider_changes.jsonl).
 
