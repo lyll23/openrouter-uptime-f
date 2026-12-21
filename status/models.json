@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-21T09:06:01+00:00",
- "count": 480,
+ "generated": "2026-12-21T17:08:08+00:00",
+ "count": 484,
  "models": [
   {
    "id": "aion-labs/aion-2.0",
@@ -1211,6 +1211,12 @@
   {
    "id": "moonshotai/kimi-k3.1-pro:batch",
    "name": "MoonshotAI: Kimi K3.1 Pro (batch)",
+   "created": 1792778188,
+   "context_length": 1048576
+  },
+  {
+   "id": "moonshotai/kimi-k3.1-pro:tee",
+   "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
    "created": 1792778188,
    "context_length": 1048576
   },
@@ -2703,6 +2709,12 @@
    "context_length": 1048576
   },
   {
+   "id": "z-ai/glm-5.3:tee",
+   "name": "Z.ai: GLM 5.3 (TEE)",
+   "created": 1787086655,
+   "context_length": 1048576
+  },
+  {
    "id": "z-ai/glm-5.4",
    "name": "Z.ai: GLM 5.4",
    "created": 1796186836,
@@ -2811,6 +2823,12 @@
    "context_length": 1048576
   },
   {
+   "id": "~moonshotai/kimi-pro-latest:tee",
+   "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+   "created": 1796047803,
+   "context_length": 1048576
+  },
+  {
    "id": "~openai/gpt-astra-latest",
    "name": "OpenAI: GPT Astra Latest",
    "created": 1789130932,
@@ -2879,6 +2897,12 @@
   {
    "id": "~z-ai/glm-latest:free",
    "name": "Z.ai: GLM Latest (free)",
+   "created": 1787151053,
+   "context_length": 1048576
+  },
+  {
+   "id": "~z-ai/glm-latest:tee",
+   "name": "Z.ai: GLM Latest (TEE)",
    "created": 1787151053,
    "context_length": 1048576
   }

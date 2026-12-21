@@ -107,28 +107,26 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-21T09:06:01+00:00 UTC)
+## Current status (2026-12-21T17:08:08+00:00 UTC)
 
-480 models polled, 1500 inference endpoints:
-up 1098, degraded 30, down 13, idle 359.
+484 models polled, 1510 inference endpoints:
+up 1096, degraded 33, down 11, idle 368.
 
-Currently down (13):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 10% | 0% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | n/a |
+| `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | 0% | n/a |
+| `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | n/a |
+| `deepseek/deepseek-v4-pro-0813` | `coreweave/fp8` | CoreWeave | 38% | 0% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-oss-120b` | `deepinfra/bf16` | DeepInfra | 83% | 100% |
-| `tencent/hy4-flash` | `deepinfra/fp8` | DeepInfra | 87% | 100% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 82% | 100% |
-| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 83% | n/a |
+| `nvidia/nemotron-3-ultra-550b-a55b` | `coreweave/bf16` | CoreWeave | 40% | n/a |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | n/a | n/a |
+| `openai/gpt-6-luna` | `amazon-bedrock/global` | Amazon Bedrock | 57% | 80% |
+| `openai/gpt-6.2-sol` | `google-vertex/global` | Google | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 0% | 0% |
 | `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 30% | 0% |
-| `z-ai/glm-5.3-flash` | `kt` | KT | 63% | 100% |
+| `z-ai/glm-5.3-flash` | `kt` | KT | 38% | 60% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
@@ -137,7 +135,6 @@ Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/
 ### Systemic events
 _Fleet-level changes extracted from the change logs every run; per-model churn is omitted._
 
-- **2026-12-05 01:03** — **3 models removed from the catalog in one poll**: `anthracite-org/magnum-v4-72b`, `mancer/weaver`, `undi95/remm-slerp-l2-13b`.
 - **2026-12-05 21:20** — **8 models removed from the catalog in one poll**: `mistralai/devstral-2512`, `mistralai/mistral-large`, `mistralai/mistral-large-2407`, `mistralai/mistral-saba`, `mistralai/mixtral-8x22b-instruct`, `openai/gpt-3.5-turbo-0613`, `openai/gpt-3.5-turbo-16k`, `openai/gpt-4`.
 - **2026-12-07 22:58** — **6 models added to the catalog in one poll**: `google/gemma-4-26b-a4b-it:tee`, `inclusionai/ling-3.2-flash`, `qwen/qwen4-35b-a3b:tee`, `thinkingmachines/inkling-2-mini:tee`, `z-ai/glm-5.1:tee`, `z-ai/glm-5.2:tee`.
 - **2026-12-08 20:33** — **7 models added to the catalog in one poll**: `amazon/ergo-1.0:tee`, `google/gemini-nano-banana-3`, `google/gemma-4-31b-it:tee`, `meta/muse-ember-1.1:free`, `qwen/qwen3.5-27b:tee`, `qwen/qwen3.6-27b:tee`, `qwen/qwen3.8-27b:tee`.
@@ -149,6 +146,7 @@ _Fleet-level changes extracted from the change logs every run; per-model churn i
 - **2026-12-16 01:19** — **4 models added to the catalog in one poll**: `google/lyria-4`, `juice/juice-1`, `qwen/qwen3.8-flash-next`, `scaledown/toolcall-fast:free`.
 - **2026-12-18 18:46** — **4 models added to the catalog in one poll**: `google/gemini-helium`, `google/gemini-helium:batch`, `nex-agi/nex-ic`, `~google/gemini-helium-latest`.
 - **2026-12-19 02:17** — **3 models removed from the catalog in one poll**: `z-ai/glm-4.5`, `z-ai/glm-4.5v`, `z-ai/glm-5-turbo`.
+- **2026-12-21 17:08** — **4 models added to the catalog in one poll**: `moonshotai/kimi-k3.1-pro:tee`, `z-ai/glm-5.3:tee`, `~moonshotai/kimi-pro-latest:tee`, `~z-ai/glm-latest:tee`.
 
 Full logs: [`status/model_changes.jsonl`](status/model_changes.jsonl), [`status/provider_changes.jsonl`](status/provider_changes.jsonl).
 
