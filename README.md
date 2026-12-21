@@ -107,25 +107,23 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-21T19:09:47+00:00 UTC)
+## Current status (2026-12-21T23:38:43+00:00 UTC)
 
-485 models polled, 1509 inference endpoints:
-up 1100, degraded 19, down 10, idle 378.
+488 models polled, 1519 inference endpoints:
+up 1087, degraded 23, down 8, idle 399.
 
-Currently down (10):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | 0% | n/a |
-| `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | n/a | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `deepseek/deepseek-v4-pro-0813` | `coreweave/fp8` | CoreWeave | 50% | 100% |
-| `deepseek/deepseek-v4.1-flash-1017` | `mistral/fp8` | Mistral | 43% | 100% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 10% | 0% |
+| `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | 0% | 0% |
+| `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 3% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 0% | 0% |
-| `z-ai/glm-5.1` | `baidu/fp8` | Baidu | n/a | n/a |
-| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
+| `qwen/qwen3-235b-a22b-2507` | `deepinfra/fp8/flex` | DeepInfra | 82% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 58% | 20% |
+| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 69% | 20% |
+| `z-ai/glm-5.3` | `fireworks/fast` | Fireworks | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
@@ -134,11 +132,6 @@ Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/
 ### Systemic events
 _Fleet-level changes extracted from the change logs every run; per-model churn is omitted._
 
-- **2026-12-05 21:20** — **8 models removed from the catalog in one poll**: `mistralai/devstral-2512`, `mistralai/mistral-large`, `mistralai/mistral-large-2407`, `mistralai/mistral-saba`, `mistralai/mixtral-8x22b-instruct`, `openai/gpt-3.5-turbo-0613`, `openai/gpt-3.5-turbo-16k`, `openai/gpt-4`.
-- **2026-12-07 22:58** — **6 models added to the catalog in one poll**: `google/gemma-4-26b-a4b-it:tee`, `inclusionai/ling-3.2-flash`, `qwen/qwen4-35b-a3b:tee`, `thinkingmachines/inkling-2-mini:tee`, `z-ai/glm-5.1:tee`, `z-ai/glm-5.2:tee`.
-- **2026-12-08 20:33** — **7 models added to the catalog in one poll**: `amazon/ergo-1.0:tee`, `google/gemini-nano-banana-3`, `google/gemma-4-31b-it:tee`, `meta/muse-ember-1.1:free`, `qwen/qwen3.5-27b:tee`, `qwen/qwen3.6-27b:tee`, `qwen/qwen3.8-27b:tee`.
-- **2026-12-10 08:22** — provider `hyperbolic` changed its terms of service url.
-- **2026-12-10 08:22** — provider `hyperbolic` changed its privacy policy url.
 - **2026-12-10 08:22** — provider `hyperbolic` changed its status page.
 - **2026-12-11 17:57** — **10 models removed from the catalog in one poll**: `openai/gpt-5-image`, `openai/gpt-5-mini:batch`, `openai/gpt-5-nano:batch`, `openai/gpt-5-pro`, `openai/gpt-5-pro:batch`, `openai/gpt-5:batch`, `openai/o3`, `openai/o3-pro`, +2 more.
 - **2026-12-14 23:16** — **3 models added to the catalog in one poll**: `deepseek/deepseek-v4.1-flash-1214`, `z-ai/glm-5.3:free`, `~z-ai/glm-latest:free`.
@@ -146,6 +139,11 @@ _Fleet-level changes extracted from the change logs every run; per-model churn i
 - **2026-12-18 18:46** — **4 models added to the catalog in one poll**: `google/gemini-helium`, `google/gemini-helium:batch`, `nex-agi/nex-ic`, `~google/gemini-helium-latest`.
 - **2026-12-19 02:17** — **3 models removed from the catalog in one poll**: `z-ai/glm-4.5`, `z-ai/glm-4.5v`, `z-ai/glm-5-turbo`.
 - **2026-12-21 17:08** — **4 models added to the catalog in one poll**: `moonshotai/kimi-k3.1-pro:tee`, `z-ai/glm-5.3:tee`, `~moonshotai/kimi-pro-latest:tee`, `~z-ai/glm-latest:tee`.
+- **2026-12-21 23:38** — **3 models added to the catalog in one poll**: `anthropic/claude-opus-5.6`, `anthropic/claude-sonnet-5.6`, `openai/gpt-6.2-cyber`.
+- **2026-12-21 23:38** — provider `anyscale` changed its terms of service url.
+- **2026-12-21 23:38** — provider `anyscale` changed its privacy policy url.
+- **2026-12-21 23:38** — provider `juice` changed its terms of service url.
+- **2026-12-21 23:38** — provider `juice` changed its privacy policy url.
 
 Full logs: [`status/model_changes.jsonl`](status/model_changes.jsonl), [`status/provider_changes.jsonl`](status/provider_changes.jsonl).
 
