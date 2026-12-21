@@ -107,24 +107,24 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-21T01:20:53+00:00 UTC)
+## Current status (2026-12-21T02:17:34+00:00 UTC)
 
-479 models polled, 1501 inference endpoints:
-up 1068, degraded 21, down 11, idle 401.
+480 models polled, 1503 inference endpoints:
+up 1054, degraded 28, down 11, idle 410.
 
 Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `cohere/command-r-08-2024` | `cohere` | Cohere | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1214` | `primalabs/mxfp4` | PrimaLabs | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash-1214` | `primalabs/mxfp4` | PrimaLabs | n/a | n/a |
 | `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | n/a |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | n/a |
 | `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 0% | n/a |
 | `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 0% | 0% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | n/a |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 33% | 20% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 40% | 100% |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 33% | 80% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
 | `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
 | `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | 0% |
 
