@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T18:21:13+00:00",
- "count": 487,
+ "generated": "2026-12-22T22:07:36+00:00",
+ "count": 488,
  "models": [
   {
    "id": "aion-labs/aion-2.0",
@@ -243,6 +243,12 @@
    "context_length": 1000000
   },
   {
+   "id": "anthropic/claude-opus-5.6:batch",
+   "name": "Anthropic: Claude Opus 5.6 (batch)",
+   "created": 1797877359,
+   "context_length": 1000000
+  },
+  {
    "id": "anthropic/claude-opus-5:batch",
    "name": "Anthropic: Claude Opus 5 (batch)",
    "created": 1784912544,
@@ -287,6 +293,12 @@
   {
    "id": "anthropic/claude-sonnet-5.6",
    "name": "Anthropic: Claude Sonnet 5.6",
+   "created": 1797877358,
+   "context_length": 1000000
+  },
+  {
+   "id": "anthropic/claude-sonnet-5.6:batch",
+   "name": "Anthropic: Claude Sonnet 5.6 (batch)",
    "created": 1797877358,
    "context_length": 1000000
   },
@@ -847,12 +859,6 @@
    "name": "IBM: Granite 4.2 8B",
    "created": 1788206780,
    "context_length": 131072
-  },
-  {
-   "id": "inclusionai/ling-3.0-flash",
-   "name": "inclusionAI: Ling 3.0 Flash",
-   "created": 1784818580,
-   "context_length": 262144
   },
   {
    "id": "inclusionai/ling-3.1-flash",
@@ -2385,8 +2391,8 @@
    "context_length": 1000000
   },
   {
-   "id": "scaledown/toolcall-fast:free",
-   "name": "ScaleDown: Toolcall Fast (free)",
+   "id": "scaledown/toolcall-fast",
+   "name": "ScaleDown: Toolcall Fast",
    "created": 1797356898,
    "context_length": 100000
   },
