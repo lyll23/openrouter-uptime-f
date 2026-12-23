@@ -107,22 +107,25 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-22T23:20:55+00:00 UTC)
+## Current status (2026-12-23T02:32:54+00:00 UTC)
 
-488 models polled, 1525 inference endpoints:
-up 1110, degraded 22, down 7, idle 384.
+488 models polled, 1526 inference endpoints:
+up 1093, degraded 33, down 10, idle 388.
 
-Currently down (7):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | n/a | n/a |
-| `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | n/a |
-| `moonshotai/kimi-k2.6` | `deepinfra/fp4/flex` | DeepInfra | 40% | 0% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 20% | 0% |
-| `qwen/qwen3-235b-a22b-2507` | `deepinfra/fp8/flex` | DeepInfra | 24% | n/a |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 43% | 40% |
-| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 33% | 40% |
+| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 70% | 100% |
+| `google/gemma-4-31b-it:tee` | `cohere/bf16` | Cohere | 0% | n/a |
+| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 0% | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 3% | 0% |
+| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 76% | n/a |
+| `prime-intellect/intellect-4:free` | `primeintellect/mxfp8` | PrimeIntellect | 63% | 100% |
+| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 17% | 0% |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 100% | n/a |
+| `z-ai/glm-5.3-flash` | `doubleword/fp4` | Doubleword | 59% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
