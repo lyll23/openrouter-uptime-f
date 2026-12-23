@@ -107,25 +107,27 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-23T10:22:04+00:00 UTC)
+## Current status (2026-12-23T10:46:48+00:00 UTC)
 
-488 models polled, 1531 inference endpoints:
-up 1137, degraded 27, down 10, idle 355.
+488 models polled, 1532 inference endpoints:
+up 1141, degraded 31, down 12, idle 346.
 
-Currently down (10):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-chat` | `deepinfra/fp4/flex` | DeepInfra | 50% | 0% |
-| `deepseek/deepseek-chat` | `deepinfra/fp4` | DeepInfra | 50% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 30% | 100% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 38% | 33% |
-| `google/gemma-4-31b-it` | `inference-net/fp8/us` | InferenceNet | n/a | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 7% | 20% |
-| `perplexity/sonar-deep-research` | `perplexity` | Perplexity | 0% | n/a |
+| `deepseek/deepseek-chat` | `deepinfra/fp4/flex` | DeepInfra | 40% | 0% |
+| `deepseek/deepseek-chat` | `deepinfra/fp4` | DeepInfra | 40% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 69% | 0% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 20% | 50% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 12% | 0% |
+| `google/gemma-4-31b-it` | `inference-net/fp8/us` | InferenceNet | 0% | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 7% | 0% |
 | `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 75% | n/a |
+| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
