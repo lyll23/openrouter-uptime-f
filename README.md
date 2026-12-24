@@ -107,23 +107,19 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-23T23:11:26+00:00 UTC)
+## Current status (2026-12-24T02:44:07+00:00 UTC)
 
-489 models polled, 1535 inference endpoints:
-up 1086, degraded 53, down 8, idle 386.
+489 models polled, 1536 inference endpoints:
+up 1112, degraded 23, down 4, idle 395.
 
-Currently down (8):
+Currently down (4):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | n/a | n/a |
-| `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 74% | 75% |
-| `ibm-granite/granite-4.2-8b` | `coreweave/bf16` | CoreWeave | 90% | 100% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-oss-120b` | `coreweave/fp4` | CoreWeave | 90% | 100% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 64% | 0% |
-| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 80% | 0% |
+| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 35% | 0% |
+| `qwen/qwen3-235b-a22b-2507` | `deepinfra/fp8/flex` | DeepInfra | 43% | 100% |
+| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
@@ -132,9 +128,6 @@ Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/
 ### Systemic events
 _Fleet-level changes extracted from the change logs every run; per-model churn is omitted._
 
-- **2026-12-21 23:38** — provider `juice` changed its privacy policy url.
-- **2026-12-22 22:07** — **3 models added to the catalog in one poll**: `anthropic/claude-opus-5.6:batch`, `anthropic/claude-sonnet-5.6:batch`, `scaledown/toolcall-fast`.
-- **2026-12-22 22:07** — provider `thinkingmachines` changed its terms of service url.
 - **2026-12-22 22:07** — provider `thinkingmachines` changed its privacy policy url.
 - **2026-12-23 22:16** — provider `stepfun` changed its privacy policy url.
 - **2026-12-23 22:16** — provider `z-ai` changed its terms of service url.
@@ -144,6 +137,9 @@ _Fleet-level changes extracted from the change logs every run; per-model churn i
 - **2026-12-23 22:16** — provider `dekallm` changed its privacy policy url.
 - **2026-12-23 22:16** — provider `makora` changed its terms of service url.
 - **2026-12-23 22:16** — provider `makora` changed its privacy policy url.
+- **2026-12-24 02:44** — provider `alchemy` changed its terms of service url.
+- **2026-12-24 02:44** — provider `alchemy` changed its privacy policy url.
+- **2026-12-24 02:44** — provider `alchemy` changed its status page.
 
 Full logs: [`status/model_changes.jsonl`](status/model_changes.jsonl), [`status/provider_changes.jsonl`](status/provider_changes.jsonl).
 
