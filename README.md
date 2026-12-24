@@ -107,21 +107,18 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-24T09:29:18+00:00 UTC)
+## Current status (2026-12-24T11:39:40+00:00 UTC)
 
-490 models polled, 1534 inference endpoints:
-up 1125, degraded 22, down 6, idle 379.
+490 models polled, 1536 inference endpoints:
+up 1120, degraded 20, down 3, idle 391.
 
-Currently down (6):
+Currently down (3):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 70% | 40% |
-| `deepseek/deepseek-v4-pro` | `siliconflow/fp8` | SiliconFlow | 67% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `alibaba` | Alibaba | 0% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-6.2-astra` | `google-vertex/global` | Google | 0% | n/a |
-| `z-ai/glm-5.4` | `crusoe` | Crusoe | 0% | n/a |
+| `prime-intellect/intellect-4:free` | `primeintellect/mxfp8` | PrimeIntellect | 37% | 0% |
+| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 64% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
