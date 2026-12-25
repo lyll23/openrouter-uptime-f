@@ -107,22 +107,23 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-25T01:55:17+00:00 UTC)
+## Current status (2026-12-25T06:22:16+00:00 UTC)
 
-489 models polled, 1524 inference endpoints:
-up 1089, degraded 19, down 7, idle 407.
+489 models polled, 1525 inference endpoints:
+up 1079, degraded 18, down 8, idle 418.
 
-Currently down (7):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | n/a | n/a |
-| `meta/muse-spark-1.3` | `azure` | Azure | 46% | 0% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | n/a | n/a |
+| `meta/muse-ember-1.1` | `azure` | Azure | 17% | 0% |
+| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 0% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | 0% |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 40% | 0% |
-| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 12% | 100% |
-| `z-ai/glm-5.4` | `alibaba` | Alibaba | 0% | n/a |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 50% | 0% |
+| `openai/gpt-oss-120b` | `amazon-bedrock/eu-west-1` | Amazon Bedrock | 36% | 0% |
+| `qwen/qwen3.5-27b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `z-ai/glm-5.1:tee` | `chutes/fp8` | Chutes | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
