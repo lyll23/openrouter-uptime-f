@@ -107,20 +107,21 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-25T16:27:05+00:00 UTC)
+## Current status (2026-12-25T19:56:03+00:00 UTC)
 
-490 models polled, 1526 inference endpoints:
-up 1090, degraded 22, down 5, idle 407.
+490 models polled, 1522 inference endpoints:
+up 1095, degraded 17, down 6, idle 402.
 
-Currently down (5):
+Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-chat` | `streamlake` | StreamLake | 90% | 100% |
-| `google/gemini-nano-banana-2.1` | `google-ai-studio` | Google AI Studio | 50% | n/a |
-| `meta/muse-ember-1.1` | `azure` | Azure | 23% | 20% |
+| `meta/muse-ember-1.1` | `azure` | Azure | 43% | 20% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3-235b-a22b-2507` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
+| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | 0% |
+| `reflection/beam-1.0-501b-a23b` | `together/us` | Together | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 0% | n/a |
+| `z-ai/glm-5.1:tee` | `chutes/fp8` | Chutes | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
