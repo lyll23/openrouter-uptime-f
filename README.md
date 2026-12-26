@@ -107,23 +107,19 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-26T07:50:36+00:00 UTC)
+## Current status (2026-12-26T13:23:42+00:00 UTC)
 
-491 models polled, 1533 inference endpoints:
-up 1069, degraded 21, down 8, idle 433.
+491 models polled, 1524 inference endpoints:
+up 1069, degraded 22, down 4, idle 427.
 
-Currently down (8):
+Currently down (4):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 17% | 40% |
-| `moonshotai/kimi-k3:tee` | `chutes/mxfp4` | Chutes | 0% | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 67% | 60% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 79% | 25% |
-| `qwen/qwen3-32b` | `deepinfra/fp8/flex` | DeepInfra | 54% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 86% | n/a |
-| `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 7% | 0% |
+| `qwen/qwen3.6-27b` | `deepinfra/fp8` | DeepInfra | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 67% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
