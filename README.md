@@ -107,18 +107,19 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-25T21:30:34+00:00 UTC)
+## Current status (2026-12-26T00:11:34+00:00 UTC)
 
-490 models polled, 1520 inference endpoints:
-up 1081, degraded 17, down 3, idle 417.
+490 models polled, 1523 inference endpoints:
+up 1074, degraded 21, down 4, idle 422.
 
-Currently down (3):
+Currently down (4):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `deepseek/deepseek-v4-flash-vision-exp` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | 0% |
-| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
+| `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 30% | 0% |
+| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 50% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
