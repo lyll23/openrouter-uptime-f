@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T14:28:39+00:00",
- "count": 491,
+ "generated": "2026-12-26T18:55:53+00:00",
+ "count": 493,
  "models": [
   {
    "id": "aion-labs/aion-2.0",
@@ -1161,6 +1161,12 @@
    "context_length": 131072
   },
   {
+   "id": "mistralai/mistral-nemo:tee",
+   "name": "Mistral: Mistral Nemo (TEE)",
+   "created": 1721347200,
+   "context_length": 131072
+  },
+  {
    "id": "mistralai/mistral-small-24b-instruct-2501",
    "name": "Mistral: Mistral Small 3",
    "created": 1738255409,
@@ -1253,12 +1259,6 @@
   {
    "id": "moonshotai/kimi-k3:batch",
    "name": "MoonshotAI: Kimi K3 (batch)",
-   "created": 1784215858,
-   "context_length": 1048576
-  },
-  {
-   "id": "moonshotai/kimi-k3:tee",
-   "name": "MoonshotAI: Kimi K3 (TEE)",
    "created": 1784215858,
    "context_length": 1048576
   },
@@ -2073,6 +2073,12 @@
    "context_length": 262144
   },
   {
+   "id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+   "name": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
+   "created": 1753806965,
+   "context_length": 262144
+  },
+  {
    "id": "qwen/qwen3-32b",
    "name": "Qwen: Qwen3 32B",
    "created": 1745875945,
@@ -2103,6 +2109,12 @@
    "context_length": 262144
   },
   {
+   "id": "qwen/qwen3-coder-next:tee",
+   "name": "Qwen: Qwen3 Coder Next (TEE)",
+   "created": 1770164101,
+   "context_length": 262144
+  },
+  {
    "id": "qwen/qwen3-next-80b-a3b-instruct",
    "name": "Qwen: Qwen3 Next 80B A3B Instruct",
    "created": 1757612213,
@@ -2117,6 +2129,12 @@
   {
    "id": "qwen/qwen3-vl-30b-a3b-instruct",
    "name": "Qwen: Qwen3 VL 30B A3B Instruct",
+   "created": 1759794476,
+   "context_length": 262144
+  },
+  {
+   "id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+   "name": "Qwen: Qwen3 VL 30B A3B Instruct (TEE)",
    "created": 1759794476,
    "context_length": 262144
   },
@@ -2849,12 +2867,6 @@
   {
    "id": "~moonshotai/kimi-latest",
    "name": "MoonshotAI: Kimi Latest",
-   "created": 1777318428,
-   "context_length": 1048576
-  },
-  {
-   "id": "~moonshotai/kimi-latest:tee",
-   "name": "MoonshotAI: Kimi Latest (TEE)",
    "created": 1777318428,
    "context_length": 1048576
   },

@@ -107,22 +107,23 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-26T14:28:39+00:00 UTC)
+## Current status (2026-12-26T18:55:53+00:00 UTC)
 
-491 models polled, 1524 inference endpoints:
-up 1076, degraded 19, down 7, idle 420.
+493 models polled, 1532 inference endpoints:
+up 1094, degraded 24, down 8, idle 404.
 
-Currently down (7):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 71% | 67% |
-| `deepseek/deepseek-v4.1-flash-1017` | `mistral/contributor` | Mistral | 0% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 26% | 60% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 37% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 17% | 0% |
 | `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
-| `meta/muse-wonder` | `azure` | Azure | 0% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 0% | n/a |
+| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 31% | n/a |
+| `qwen/qwen3-14b` | `deepinfra/fp8/priority` | DeepInfra | 58% | 100% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 80% | 50% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
@@ -131,7 +132,6 @@ Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/
 ### Systemic events
 _Fleet-level changes extracted from the change logs every run; per-model churn is omitted._
 
-- **2026-12-22 22:07** — provider `thinkingmachines` changed its privacy policy url.
 - **2026-12-23 22:16** — provider `stepfun` changed its privacy policy url.
 - **2026-12-23 22:16** — provider `z-ai` changed its terms of service url.
 - **2026-12-23 22:16** — provider `z-ai` changed its privacy policy url.
@@ -143,6 +143,7 @@ _Fleet-level changes extracted from the change logs every run; per-model churn i
 - **2026-12-24 02:44** — provider `alchemy` changed its terms of service url.
 - **2026-12-24 02:44** — provider `alchemy` changed its privacy policy url.
 - **2026-12-24 02:44** — provider `alchemy` changed its status page.
+- **2026-12-26 18:55** — **4 models added to the catalog in one poll**: `mistralai/mistral-nemo:tee`, `qwen/qwen3-30b-a3b-instruct-2507:tee`, `qwen/qwen3-coder-next:tee`, `qwen/qwen3-vl-30b-a3b-instruct:tee`.
 
 Full logs: [`status/model_changes.jsonl`](status/model_changes.jsonl), [`status/provider_changes.jsonl`](status/provider_changes.jsonl).
 
