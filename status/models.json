@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T22:43:16+00:00",
- "count": 493,
+ "generated": "2026-12-27T01:58:36+00:00",
+ "count": 495,
  "models": [
   {
    "id": "aion-labs/aion-2.0",
@@ -420,6 +420,12 @@
    "id": "deepseek/deepseek-v3.2-exp",
    "name": "DeepSeek: DeepSeek V3.2 Exp",
    "created": 1759150481,
+   "context_length": 163840
+  },
+  {
+   "id": "deepseek/deepseek-v3.2:tee",
+   "name": "DeepSeek: DeepSeek V3.2 (TEE)",
+   "created": 1764594642,
    "context_length": 163840
   },
   {
@@ -1883,6 +1889,12 @@
   {
    "id": "openai/gpt-oss-120b:batch",
    "name": "OpenAI: gpt-oss-120b (batch)",
+   "created": 1754414231,
+   "context_length": 131072
+  },
+  {
+   "id": "openai/gpt-oss-120b:tee",
+   "name": "OpenAI: gpt-oss-120b (TEE)",
    "created": 1754414231,
    "context_length": 131072
   },
