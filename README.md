@@ -107,29 +107,29 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-28T05:58:35+00:00 UTC)
+## Current status (2026-12-28T11:48:37+00:00 UTC)
 
-496 models polled, 1530 inference endpoints:
-up 1086, degraded 23, down 14, idle 405.
+496 models polled, 1534 inference endpoints:
+up 1097, degraded 19, down 14, idle 402.
 
 Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 73% | 20% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | n/a | n/a |
-| `google/gemma-3-27b-it` | `deepinfra/fp8/flex` | DeepInfra | 70% | n/a |
-| `moonshotai/kimi-k2.6` | `deepinfra/fp4/flex` | DeepInfra | 55% | 75% |
+| `deepseek/deepseek-v3.2:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `meta/muse-wonder` | `azure` | Azure | 25% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `relace/fp4` | Relace | 3% | 20% |
+| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks/spot` | Fireworks | 67% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-oss-20b` | `siliconflow/fp8` | SiliconFlow | 93% | 80% |
-| `qwen/qwen3-32b` | `siliconflow/fp8` | SiliconFlow | 20% | 0% |
-| `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | 0% |
+| `qwen/qwen3.8-27b` | `primeintellect/flex` | PrimeIntellect | 72% | 20% |
+| `qwen/qwen3.8-27b` | `primeintellect/fp8` | PrimeIntellect | 11% | 0% |
+| `qwen/qwen3.8-27b` | `primeintellect/fast` | PrimeIntellect | 0% | 0% |
+| `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | n/a |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `scaledown/toolcall-fast` | `scaledown/us` | ScaleDown | n/a | n/a |
 | `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 72% | 100% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 7% | 0% |
+| `z-ai/glm-5.3` | `sambanova` | SambaNova | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
