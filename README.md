@@ -107,25 +107,22 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-29T04:41:34+00:00 UTC)
+## Current status (2026-12-29T07:43:48+00:00 UTC)
 
-491 models polled, 1525 inference endpoints:
-up 1082, degraded 28, down 10, idle 404.
+491 models polled, 1527 inference endpoints:
+up 1093, degraded 31, down 7, idle 395.
 
-Currently down (10):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/ergo-1.0:tee` | `chutes/mxfp4` | Chutes | 0% | n/a |
-| `meta/muse-wonder` | `azure` | Azure | 60% | 20% |
+| `deepseek/deepseek-v4-pro-0813` | `deepseek` | DeepSeek | 50% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 45% | 0% |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 14% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | n/a |
-| `qwen/qwen3.5-122b-a10b` | `alibaba` | Alibaba | 0% | 0% |
-| `qwen/qwen3.5-35b-a3b` | `alibaba` | Alibaba | 0% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 60% | 100% |
+| `qwen/qwen3-coder-next:tee` | `chutes/fp4` | Chutes | 50% | n/a |
+| `qwen/qwen4-35b-a3b:tee` | `cohere/fp8` | Cohere | 50% | 80% |
 | `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
-| `z-ai/glm-5.1:tee` | `chutes/fp8` | Chutes | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
