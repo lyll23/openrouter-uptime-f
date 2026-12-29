@@ -107,19 +107,21 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-28T22:38:30+00:00 UTC)
+## Current status (2026-12-29T00:39:09+00:00 UTC)
 
-491 models polled, 1527 inference endpoints:
-up 1100, degraded 29, down 4, idle 393.
+491 models polled, 1526 inference endpoints:
+up 1092, degraded 29, down 6, idle 398.
 
-Currently down (4):
+Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 50% | 100% |
-| `mistralai/mistral-nemo` | `io-net/fp8` | Io Net | 86% | 100% |
+| `deepseek/deepseek-v4-flash` | `deepinfra/fp8/flex` | DeepInfra | 70% | 100% |
+| `deepseek/deepseek-v4.1-flash-1214` | `fireworks/flex` | Fireworks | 17% | 40% |
+| `google/gemma-3-4b-it` | `deepinfra/bf16/flex` | DeepInfra | 67% | n/a |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 47% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3.6-35b-a3b` | `siliconflow/fp8` | SiliconFlow | 25% | n/a |
+| `qwen/qwen3.5-9b` | `primeintellect/flex` | PrimeIntellect | 38% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
