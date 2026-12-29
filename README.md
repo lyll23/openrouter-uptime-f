@@ -107,17 +107,24 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-29T15:58:56+00:00 UTC)
+## Current status (2026-12-29T21:17:42+00:00 UTC)
 
-491 models polled, 1528 inference endpoints:
-up 1114, degraded 40, down 2, idle 371.
+491 models polled, 1535 inference endpoints:
+up 1116, degraded 39, down 9, idle 370.
 
-Currently down (2):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `scaledown/summarize` | `scaledown/us` | ScaleDown | 70% | 20% |
+| `deepseek/deepseek-chat` | `deepinfra/fp4/flex` | DeepInfra | 43% | 100% |
+| `deepseek/deepseek-chat` | `deepinfra/fp4` | DeepInfra | 47% | 100% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 42% | 100% |
+| `qwen/qwen3-235b-a22b-2507` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
+| `qwen/qwen3.5-35b-a3b` | `siliconflow/fp8` | SiliconFlow | 72% | 0% |
+| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
+| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/priority` | DeepInfra | 64% | n/a |
+| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | 64% | 100% |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 20% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
