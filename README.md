@@ -107,24 +107,26 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-29T21:17:42+00:00 UTC)
+## Current status (2026-12-29T22:07:48+00:00 UTC)
 
 491 models polled, 1535 inference endpoints:
-up 1116, degraded 39, down 9, idle 370.
+up 1123, degraded 22, down 11, idle 378.
 
-Currently down (9):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-chat` | `deepinfra/fp4/flex` | DeepInfra | 43% | 100% |
-| `deepseek/deepseek-chat` | `deepinfra/fp4` | DeepInfra | 47% | 100% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 42% | 100% |
-| `qwen/qwen3-235b-a22b-2507` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `qwen/qwen3.5-35b-a3b` | `siliconflow/fp8` | SiliconFlow | 72% | 0% |
-| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
-| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/priority` | DeepInfra | 64% | n/a |
-| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | 64% | 100% |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 20% | 40% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 53% | 20% |
+| `google/gemma-4-31b-it` | `deepinfra/fp8/flex` | DeepInfra | 66% | 100% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 5% | 20% |
+| `qwen/qwen3-next-80b-a3b-instruct` | `deepinfra/fp8/priority` | DeepInfra | 76% | n/a |
+| `qwen/qwen3.5-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 74% | 100% |
+| `qwen/qwen3.5-35b-a3b` | `siliconflow/fp8` | SiliconFlow | 73% | 100% |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 7% | 0% |
+| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 30% | 40% |
+| `qwen/qwen4-35b-a3b` | `nextbit/fp4` | NextBit | 50% | n/a |
+| `qwen/qwen4-35b-a3b:tee` | `cohere/fp8` | Cohere | 63% | 0% |
+| `z-ai/glm-5.3-flash` | `open-inference/fp4` | OpenInference | 83% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
