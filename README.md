@@ -107,26 +107,29 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-29T22:07:48+00:00 UTC)
+## Current status (2026-12-30T01:54:42+00:00 UTC)
 
-491 models polled, 1535 inference endpoints:
-up 1123, degraded 22, down 11, idle 378.
+491 models polled, 1533 inference endpoints:
+up 1115, degraded 25, down 14, idle 378.
 
-Currently down (11):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 53% | 20% |
-| `google/gemma-4-31b-it` | `deepinfra/fp8/flex` | DeepInfra | 66% | 100% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 5% | 20% |
-| `qwen/qwen3-next-80b-a3b-instruct` | `deepinfra/fp8/priority` | DeepInfra | 76% | n/a |
-| `qwen/qwen3.5-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 74% | 100% |
-| `qwen/qwen3.5-35b-a3b` | `siliconflow/fp8` | SiliconFlow | 73% | 100% |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 7% | 0% |
-| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 30% | 40% |
-| `qwen/qwen4-35b-a3b` | `nextbit/fp4` | NextBit | 50% | n/a |
-| `qwen/qwen4-35b-a3b:tee` | `cohere/fp8` | Cohere | 63% | 0% |
-| `z-ai/glm-5.3-flash` | `open-inference/fp4` | OpenInference | 83% | 100% |
+| `deepseek/deepseek-v3.2:tee` | `chutes/fp8` | Chutes | 0% | 0% |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 0% | n/a |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 22% | 0% |
+| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 3% | 0% |
+| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 30% | 0% |
+| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 20% | 0% |
+| `tencent/hy4.1-flash:tee` | `chutes/int4` | Chutes | 33% | n/a |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `z-ai/glm-5.1:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `z-ai/glm-5.3` | `doubleword/nvfp4/eu` | Doubleword | 48% | n/a |
+| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
