@@ -107,23 +107,31 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T02:46:32+00:00 UTC)
+## Current status (2026-12-30T09:29:54+00:00 UTC)
 
-491 models polled, 1533 inference endpoints:
-up 1094, degraded 32, down 8, idle 398.
+491 models polled, 1532 inference endpoints:
+up 1116, degraded 33, down 16, idle 366.
 
-Currently down (8):
+Currently down (16):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
-| `qwen/qwen3-coder-next:tee` | `chutes/fp4` | Chutes | 40% | n/a |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 3% | 0% |
-| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 23% | 20% |
-| `qwen/qwen4-35b-a3b` | `nextbit/fp4` | NextBit | 83% | 75% |
-| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 0% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 50% | 60% |
-| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 56% | 0% |
+| `meta/muse-glimmer-1.5:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `meta/muse-wonder` | `azure` | Azure | 44% | n/a |
+| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks/spot` | Fireworks | 0% | n/a |
+| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks` | Fireworks | 0% | n/a |
+| `openai/gpt-6.3-astra` | `azure` | Azure | 0% | n/a |
+| `qwen/qwen3-30b-a3b-instruct-2507:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 30% | 20% |
+| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 27% | 40% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 27% | 60% |
+| `qwen/qwen4-35b-a3b` | `coreweave/bf16` | CoreWeave | 50% | 40% |
+| `qwen/qwen4-35b-a3b` | `akashml/fp8` | AkashML | 80% | 80% |
+| `qwen/qwen4-35b-a3b:tee` | `cohere/fp8` | Cohere | 33% | 40% |
+| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 33% | 100% |
+| `z-ai/glm-5.1:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| plus 1 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
