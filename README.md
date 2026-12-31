@@ -107,29 +107,26 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-31T18:58:00+00:00 UTC)
+## Current status (2026-12-31T21:55:28+00:00 UTC)
 
-489 models polled, 1537 inference endpoints:
-up 1086, degraded 25, down 14, idle 411.
+489 models polled, 1538 inference endpoints:
+up 1087, degraded 21, down 11, idle 418.
 
-Currently down (14):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1214:tee` | `chutes/fp8` | Chutes | 0% | 0% |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
-| `google/gemma-4-31b-it` | `deepinfra/fp8/flex` | DeepInfra | 70% | 100% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 0% | n/a |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
-| `mistralai/mistral-nemo` | `io-net/fp8` | Io Net | 79% | 100% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 44% | n/a |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 10% | 0% |
-| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen3.8-27b:tee` | `chutes/fp8` | Chutes | n/a | n/a |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 40% | 0% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
+| `qwen/qwen3.5-9b` | `together` | Together | 31% | 50% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 31% | 40% |
 | `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 8% | 0% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 90% | 80% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
