@@ -107,25 +107,25 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-31T11:31:20+00:00 UTC)
+## Current status (2026-12-31T15:25:02+00:00 UTC)
 
-491 models polled, 1534 inference endpoints:
-up 1109, degraded 18, down 10, idle 396.
+489 models polled, 1533 inference endpoints:
+up 1100, degraded 20, down 10, idle 402.
 
 Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 27% | 0% |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `moonshotai/kimi-k2.7-code` | `moonshotai/highspeed` | Moonshot AI | 0% | 0% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 7% | 0% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 77% | 100% |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 74% | 100% |
+| `moonshotai/kimi-k2.7-code` | `moonshotai` | Moonshot AI | 0% | n/a |
+| `moonshotai/kimi-k2.7-code` | `moonshotai/highspeed` | Moonshot AI | 0% | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 17% | 0% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 62% | 60% |
 | `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 3% | 25% |
+| `tencent/hy4.1-flash:tee` | `chutes/int4` | Chutes | 67% | 0% |
+| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 59% | 50% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
@@ -134,7 +134,6 @@ Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/
 ### Systemic events
 _Fleet-level changes extracted from the change logs every run; per-model churn is omitted._
 
-- **2026-12-23 22:16** — provider `z-ai` changed its terms of service url.
 - **2026-12-23 22:16** — provider `z-ai` changed its privacy policy url.
 - **2026-12-23 22:16** — provider `aion-labs` changed its privacy policy url.
 - **2026-12-23 22:16** — provider `nebius` changed its privacy policy url.
@@ -146,6 +145,7 @@ _Fleet-level changes extracted from the change logs every run; per-model churn i
 - **2026-12-24 02:44** — provider `alchemy` changed its status page.
 - **2026-12-26 18:55** — **4 models added to the catalog in one poll**: `mistralai/mistral-nemo:tee`, `qwen/qwen3-30b-a3b-instruct-2507:tee`, `qwen/qwen3-coder-next:tee`, `qwen/qwen3-vl-30b-a3b-instruct:tee`.
 - **2026-12-28 16:17** — **5 models removed from the catalog in one poll**: `anthropic/claude-opus-4.1:batch`, `google/gemini-2.5-pro-preview`, `google/gemini-3-pro-image-preview`, `google/gemini-3.1-flash-image-preview`, `google/gemini-3.1-flash-lite-preview`.
+- **2026-12-31 15:25** — **3 models removed from the catalog in one poll**: `microsoft/phi-4`, `mistralai/codestral-2508`, `mistralai/codestral-2508:batch`.
 
 Full logs: [`status/model_changes.jsonl`](status/model_changes.jsonl), [`status/provider_changes.jsonl`](status/provider_changes.jsonl).
 
