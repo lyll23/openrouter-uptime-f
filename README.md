@@ -107,26 +107,31 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-01T00:16:31+00:00 UTC)
+## Current status (2027-01-01T02:50:02+00:00 UTC)
 
-489 models polled, 1538 inference endpoints:
-up 1101, degraded 18, down 11, idle 407.
+489 models polled, 1537 inference endpoints:
+up 1066, degraded 13, down 17, idle 440.
 
-Currently down (11):
+Currently down (17):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | n/a | n/a |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | 100% |
-| `meta/muse-ember-1.1` | `azure` | Azure | 70% | 20% |
+| `amazon/ergo-1.0:tee` | `chutes/mxfp4` | Chutes | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 13% | 40% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 0% | 0% |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `mistralai/mistral-small-3.2-24b-instruct` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 40% | 100% |
-| `qwen/qwen3-vl-235b-a22b-instruct` | `doubleword/fp8/us` | Doubleword | 0% | n/a |
-| `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | n/a |
-| `scaledown/summarize` | `scaledown/us` | ScaleDown | 43% | 100% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 43% | 100% |
-| `z-ai/glm-5.3` | `alibaba` | Alibaba | 0% | n/a |
-| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 21% | 20% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 17% | 0% |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 0% | 0% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 25% | 0% |
+| `qwen/qwen3.8-27b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 60% | 100% |
+| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 96% | 100% |
+| `z-ai/glm-5.1:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `z-ai/glm-5.3-flash` | `fireworks/spot` | Fireworks | 73% | n/a |
+| plus 2 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
