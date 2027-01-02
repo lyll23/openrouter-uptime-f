@@ -107,27 +107,26 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-02T07:49:33+00:00 UTC)
+## Current status (2027-01-02T09:38:44+00:00 UTC)
 
-491 models polled, 1532 inference endpoints:
-up 1079, degraded 10, down 12, idle 430.
+491 models polled, 1533 inference endpoints:
+up 1072, degraded 20, down 11, idle 429.
 
-Currently down (12):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 19% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 60% | 0% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | 100% |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 73% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 32% | 80% |
+| `google/gemma-3-27b-it` | `deepinfra/fp8/flex` | DeepInfra | 44% | n/a |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `moonshotai/kimi-k2.7-code` | `moonshotai/highspeed` | Moonshot AI | 0% | n/a |
+| `moonshotai/kimi-k2.7-code` | `moonshotai` | Moonshot AI | 0% | n/a |
 | `morph/morph-v3-fast` | `morph/fp8` | Morph | n/a | n/a |
 | `morph/morph-v3-large` | `morph/fp8` | Morph | n/a | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 20% | 60% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 37% | 60% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 57% | 60% |
-| `z-ai/glm-5.3-flash` | `siliconflow/fp8` | SiliconFlow | 33% | 100% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 13% | 0% |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 37% | 40% |
+| `openai/gpt-6.3-astra` | `azure` | Azure | 0% | 0% |
+| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
