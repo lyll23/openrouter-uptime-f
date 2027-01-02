@@ -107,25 +107,22 @@ own collection. See [archive operation and data access](docs/upstream-archive.md
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-02T00:47:29+00:00 UTC)
+## Current status (2027-01-02T02:39:35+00:00 UTC)
 
-490 models polled, 1531 inference endpoints:
-up 1071, degraded 25, down 10, idle 424.
+490 models polled, 1532 inference endpoints:
+up 1072, degraded 20, down 7, idle 432.
 
-Currently down (10):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `meta/muse-ember-1.1` | `azure` | Azure | 17% | 80% |
-| `mistralai/mistral-nemo` | `io-net/fp8` | Io Net | 87% | 20% |
-| `moonshotai/kimi-k2.6` | `deepinfra/fp4/flex` | DeepInfra | 36% | 0% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
+| `moonshotai/kimi-k2.7-code` | `moonshotai/highspeed` | Moonshot AI | 0% | n/a |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 10% | 0% |
-| `qwen/qwen3.5-9b` | `together` | Together | 57% | 50% |
-| `z-ai/glm-5.3-flash` | `fireworks/spot` | Fireworks | 29% | n/a |
-| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 23% | 0% |
-| `z-ai/glm-5.3-flash` | `fireworks` | Fireworks | 29% | n/a |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 23% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
